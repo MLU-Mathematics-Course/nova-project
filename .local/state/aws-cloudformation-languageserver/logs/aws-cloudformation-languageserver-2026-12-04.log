@@ -143,3 +143,13 @@
 {"level":30,"time":1796352355856,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"Remote","msg":"Fetching https://schema.cloudformation.us-east-2.amazonaws.com/CloudformationSchema.zip"}
 {"level":40,"time":1796352356462,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"File","code":"ENOENT","msg":"/home/sagemaker-user/.local/state/aws-cloudformation-languageserver/filedb/v4/public_schemas.3410023046.enc does not exist"}
 {"level":30,"time":1796352356895,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"GetPublicSchemaTask","msg":"1664 public schemas downloaded for us-east-2 and saved"}
+{"level":30,"time":1796352375796,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"CfnLintService","msg":"cfn-lint is disabled or there are no templates, skipping Pyodide initialization"}
+{"level":30,"time":1796352394666,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"CfnLintService","msg":"cfn-lint is disabled or there are no templates, skipping Pyodide initialization"}
+{"level":30,"time":1796352400299,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"CfnLintService","msg":"cfn-lint is disabled or there are no templates, skipping Pyodide initialization"}
+{"level":30,"time":1796352411830,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"CfnLintService","msg":"cfn-lint is disabled or there are no templates, skipping Pyodide initialization"}
+{"level":30,"time":1796352415021,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"CfnLintService","msg":"cfn-lint is disabled or there are no templates, skipping Pyodide initialization"}
+{"level":30,"time":1796352418437,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"CfnLintService","msg":"cfn-lint is disabled or there are no templates, skipping Pyodide initialization"}
+{"level":30,"time":1796352426917,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"CfnLintService","msg":"cfn-lint is disabled or there are no templates, skipping Pyodide initialization"}
+{"level":30,"time":1796352427099,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"CfnLintService","msg":"cfn-lint is disabled or there are no templates, skipping Pyodide initialization"}
+{"level":30,"time":1796352433896,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"CfnLintService","msg":"cfn-lint is disabled or there are no templates, skipping Pyodide initialization"}
+{"level":30,"time":1796352440222,"pid":19764,"hostname":"default","name":"AWS CloudFormation","clazz":"CfnLintService","msg":"cfn-lint is disabled or there are no templates, skipping Pyodide initialization"}
