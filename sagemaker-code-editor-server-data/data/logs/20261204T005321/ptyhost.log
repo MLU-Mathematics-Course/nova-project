@@ -30,3 +30,35 @@
 2026-12-04 02:51:05.917 [info] Persistent process reconnection "14"
 2026-12-04 02:51:06.010 [info] Persistent process "13": Replaying 930 chars and 1 size events
 2026-12-04 02:51:06.016 [info] Persistent process "14": Replaying 1636 chars and 1 size events
+2026-12-04 02:52:35.435 [info] Expanding terminal instance, old id -2cb913a9-13 -> new id undefined
+2026-12-04 02:52:35.435 [info] Expanding terminal instance, old id -2cb913a9-14 -> new id undefined
+2026-12-04 02:52:38.038 [warning] Persistent process "13": Process had no disconnect runners but was an orphan
+2026-12-04 02:52:38.038 [info] Persistent process reconnection "13"
+2026-12-04 02:52:38.054 [warning] Persistent process "14": Process had no disconnect runners but was an orphan
+2026-12-04 02:52:38.054 [info] Persistent process reconnection "14"
+2026-12-04 02:52:38.133 [info] Persistent process "13": Replaying 930 chars and 1 size events
+2026-12-04 02:52:38.227 [info] Persistent process "14": Replaying 1636 chars and 1 size events
+2026-12-04 02:53:09.065 [info] Expanding terminal instance, old id -2cb913a9-13 -> new id undefined
+2026-12-04 02:53:09.065 [info] Expanding terminal instance, old id -2cb913a9-14 -> new id undefined
+2026-12-04 02:53:12.831 [warning] Persistent process "13": Process had no disconnect runners but was an orphan
+2026-12-04 02:53:12.831 [info] Persistent process reconnection "13"
+2026-12-04 02:53:12.832 [warning] Persistent process "14": Process had no disconnect runners but was an orphan
+2026-12-04 02:53:12.832 [info] Persistent process reconnection "14"
+2026-12-04 02:53:12.927 [info] Persistent process "13": Replaying 930 chars and 1 size events
+2026-12-04 02:53:12.927 [info] Persistent process "14": Replaying 1636 chars and 1 size events
+2026-12-04 02:53:38.133 [info] Expanding terminal instance, old id -2cb913a9-13 -> new id undefined
+2026-12-04 02:53:38.133 [info] Expanding terminal instance, old id -2cb913a9-14 -> new id undefined
+2026-12-04 02:53:39.963 [warning] Persistent process "13": Process had no disconnect runners but was an orphan
+2026-12-04 02:53:39.963 [info] Persistent process reconnection "13"
+2026-12-04 02:53:40.004 [warning] Persistent process "14": Process had no disconnect runners but was an orphan
+2026-12-04 02:53:40.004 [info] Persistent process reconnection "14"
+2026-12-04 02:53:40.065 [info] Persistent process "13": Replaying 930 chars and 1 size events
+2026-12-04 02:53:40.085 [info] Persistent process "14": Replaying 1636 chars and 1 size events
+2026-12-04 02:54:44.104 [info] Expanding terminal instance, old id -2cb913a9-13 -> new id undefined
+2026-12-04 02:54:44.104 [info] Expanding terminal instance, old id -2cb913a9-14 -> new id undefined
+2026-12-04 02:54:48.392 [warning] Persistent process "13": Process had no disconnect runners but was an orphan
+2026-12-04 02:54:48.392 [info] Persistent process reconnection "13"
+2026-12-04 02:54:48.392 [warning] Persistent process "14": Process had no disconnect runners but was an orphan
+2026-12-04 02:54:48.392 [info] Persistent process reconnection "14"
+2026-12-04 02:54:48.481 [info] Persistent process "13": Replaying 930 chars and 1 size events
+2026-12-04 02:54:48.482 [info] Persistent process "14": Replaying 1636 chars and 1 size events
