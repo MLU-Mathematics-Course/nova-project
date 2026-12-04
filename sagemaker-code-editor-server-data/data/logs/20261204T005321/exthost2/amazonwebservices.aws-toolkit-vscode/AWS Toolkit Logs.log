@@ -42,3 +42,4 @@
 2026-12-04 01:58:54.700 [error] notifications: Failed to fetch at endpoint: https://idetoolkits-hostedfiles.amazonaws.com/Notifications/VSCode/emergency/1.x.json, err: TypeError: Cannot read properties of undefined (reading 'headers')
 2026-12-04 01:59:27.702 [error] notifications: Failed to fetch at endpoint: https://idetoolkits-hostedfiles.amazonaws.com/Notifications/VSCode/emergency/1.x.json, err: TypeError: Cannot read properties of undefined (reading 'headers')
 2026-12-04 01:59:27.703 [error] notifications: Unable to fetch emergency notifications: TypeError: Cannot read properties of undefined (reading 'headers')
+2026-12-04 02:32:41.055 [info] telemetry: sent batch (size=1)

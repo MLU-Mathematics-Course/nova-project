@@ -1,2 +1,3 @@
 2026-12-04 00:56:35.656 [info] Log level: Info
 2026-12-04 01:47:26.635 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: No GitHub authentication session available.
+2026-12-04 02:33:59.363 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_loadAssignableUsers] Failed to load assignable user(s) for MLU-Mathematics-Course/nova-project: Error: No GitHub authentication session available.

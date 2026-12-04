@@ -616,3 +616,601 @@
     '/home/sagemaker-user/*/.venv'
   ]
 }
+2026-12-04 02:14:13.790 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:14:13.801 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:14:13.802 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:14:13.802 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:14:13.803 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:14:13.813 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:14:13.814 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:14:13.814 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:14:31.270 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:14:31.284 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:14:31.285 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:14:31.285 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:14:31.286 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:14:31.300 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:14:31.301 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:14:31.301 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:15:49.196 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:15:49.216 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:15:49.216 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:15:49.217 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:15:49.219 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:15:49.237 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:15:49.239 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:15:49.240 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:17:05.482 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:17:05.504 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:17:05.504 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:17:05.505 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:17:05.507 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:17:05.519 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:17:05.520 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:17:05.520 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:19:02.274 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:19:02.292 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:19:02.293 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:19:02.293 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:19:02.297 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:19:02.338 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:19:02.346 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:19:02.348 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:23:12.623 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:23:12.634 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:23:12.635 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:23:12.635 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:23:53.563 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:23:53.577 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:23:53.579 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:23:53.579 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:23:53.580 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:23:53.591 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:23:53.591 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:23:53.592 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:24:42.895 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:24:42.905 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:24:42.906 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:24:42.906 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:24:42.907 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:24:42.918 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:24:42.918 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:24:42.919 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:26:44.032 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:26:44.048 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:26:44.049 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:26:44.049 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:26:45.039 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:26:45.055 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:26:45.056 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:26:45.056 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:30:54.929 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:30:54.941 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:30:54.942 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:30:54.942 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:30:54.943 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:30:54.957 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:30:54.957 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:30:54.958 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:31:24.664 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:31:24.676 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:31:24.676 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:31:24.677 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at processTicksAndRejections (node:internal/process/task_queues:89:21)
+	at runNextTicks (node:internal/process/task_queues:68:3)
+	at process.processImmediate (node:internal/timers:452:9)
+	at process.topLevelDomainCallback (node:domain:161:15)
+	at process.callbackTrampoline (node:internal/async_hooks:128:24)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:31:32.471 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:31:32.481 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:31:32.482 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:31:32.482 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:31:35.107 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:31:35.119 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:31:35.120 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:31:35.120 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}

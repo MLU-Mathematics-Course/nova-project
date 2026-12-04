@@ -239,3 +239,81 @@ DynamicFeatureFlag(StaticFeatureFlag(feature=Constants, enabled=false))
 DynamicFeatureFlag(StaticFeatureFlag(feature=FileDb, enabled=true), LocalHostTargetedFeatureFlag(enabled=true, fleet=FleetTargetedFeatureFlag(feature=FileDb, percentage=100)))
 DynamicFeatureFlag(StaticFeatureFlag(feature=CfnValidate, enabled=true), LocalHostTargetedFeatureFlag(enabled=false, fleet=FleetTargetedFeatureFlag(feature=CfnValidate, percentage=25)))
 DynamicTargetedFeatureFlag(StaticFeatureFlag(feature=EnhancedDryRun, enabled=true), LocalHostTargetedFeatureFlag(enabled=true, fleet=FleetTargetedFeatureFlag(feature=EnhancedDryRun, percentage=100)), StaticFeatureFlag(feature=EnhancedDryRun, enabled=true), RegionAllowlistFeatureFlag(feature=EnhancedDryRun, regions=[us-east-1, us-east-2, us-west-1, us-west-2, ca-central-1, ca-west-1, sa-east-1, mx-central-1, eu-north-1, eu-west-1, eu-west-2, eu-west-3, eu-central-1, eu-central-2, eu-south-1, eu-south-2, ap-east-1, ap-east-2, ap-south-1, ap-south-2, ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-southeast-1, ap-southeast-2, ap-southeast-3, ap-southeast-4, ap-southeast-5, ap-southeast-7, me-south-1, me-central-1, af-south-1, il-central-1]))
+[02:12:17 AM] INFO: [Remote] Fetching https://raw.githubusercontent.com/aws-cloudformation/cloudformation-languageserver/refs/heads/main/assets/featureFlag/prod.json
+[02:12:17 AM] INFO: [FeatureFlagProvider] Updated and saved feature flags
+[02:12:17 AM] INFO: [FeatureFlagProvider] Feature flags:
+DynamicFeatureFlag(StaticFeatureFlag(feature=Constants, enabled=false))
+DynamicFeatureFlag(StaticFeatureFlag(feature=FileDb, enabled=true), LocalHostTargetedFeatureFlag(enabled=true, fleet=FleetTargetedFeatureFlag(feature=FileDb, percentage=100)))
+DynamicFeatureFlag(StaticFeatureFlag(feature=CfnValidate, enabled=true), LocalHostTargetedFeatureFlag(enabled=false, fleet=FleetTargetedFeatureFlag(feature=CfnValidate, percentage=25)))
+DynamicTargetedFeatureFlag(StaticFeatureFlag(feature=EnhancedDryRun, enabled=true), LocalHostTargetedFeatureFlag(enabled=true, fleet=FleetTargetedFeatureFlag(feature=EnhancedDryRun, percentage=100)), StaticFeatureFlag(feature=EnhancedDryRun, enabled=true), RegionAllowlistFeatureFlag(feature=EnhancedDryRun, regions=[us-east-1, us-east-2, us-west-1, us-west-2, ca-central-1, ca-west-1, sa-east-1, mx-central-1, eu-north-1, eu-west-1, eu-west-2, eu-west-3, eu-central-1, eu-central-2, eu-south-1, eu-south-2, ap-east-1, ap-east-2, ap-south-1, ap-south-2, ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-southeast-1, ap-southeast-2, ap-southeast-3, ap-southeast-4, ap-southeast-5, ap-southeast-7, me-south-1, me-central-1, af-south-1, il-central-1]))
+[02:27:17 AM] INFO: [Remote] Fetching https://raw.githubusercontent.com/aws-cloudformation/cloudformation-languageserver/refs/heads/main/assets/featureFlag/prod.json
+[02:27:17 AM] INFO: [FeatureFlagProvider] Updated and saved feature flags
+[02:27:17 AM] INFO: [FeatureFlagProvider] Feature flags:
+DynamicFeatureFlag(StaticFeatureFlag(feature=Constants, enabled=false))
+DynamicFeatureFlag(StaticFeatureFlag(feature=FileDb, enabled=true), LocalHostTargetedFeatureFlag(enabled=true, fleet=FleetTargetedFeatureFlag(feature=FileDb, percentage=100)))
+DynamicFeatureFlag(StaticFeatureFlag(feature=CfnValidate, enabled=true), LocalHostTargetedFeatureFlag(enabled=false, fleet=FleetTargetedFeatureFlag(feature=CfnValidate, percentage=25)))
+DynamicTargetedFeatureFlag(StaticFeatureFlag(feature=EnhancedDryRun, enabled=true), LocalHostTargetedFeatureFlag(enabled=true, fleet=FleetTargetedFeatureFlag(feature=EnhancedDryRun, percentage=100)), StaticFeatureFlag(feature=EnhancedDryRun, enabled=true), RegionAllowlistFeatureFlag(feature=EnhancedDryRun, regions=[us-east-1, us-east-2, us-west-1, us-west-2, ca-central-1, ca-west-1, sa-east-1, mx-central-1, eu-north-1, eu-west-1, eu-west-2, eu-west-3, eu-central-1, eu-central-2, eu-south-1, eu-south-2, ap-east-1, ap-east-2, ap-south-1, ap-south-2, ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-southeast-1, ap-southeast-2, ap-southeast-3, ap-southeast-4, ap-southeast-5, ap-southeast-7, me-south-1, me-central-1, af-south-1, il-central-1]))
+[02:33:32 AM] ERROR: [CfnService] CloudFormation API call failed
+    err: {
+      "type": "CloudFormationServiceException",
+      "message": "The security token included in the request is expired",
+      "stack":
+          ExpiredToken: The security token included in the request is expired
+              at ProtocolLib.getErrorSchemaOrThrowBaseException (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/ProtocolLib.js:63:1)
+              at AwsQueryProtocol.handleError (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:95:46)
+              at AwsQueryProtocol.deserializeResponse (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:65:1)
+              at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/schema/middleware/schemaDeserializationMiddleware.js:8:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/legacy-root-exports/middleware-http-signing/httpSigningMiddleware.js:17:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/retry/middleware-retry/retryMiddleware.js:28:48)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/client/middleware-logger/loggerMiddleware.js:3:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:133:30)
+              at async CfnService.withClient (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:111:20)
+      "$fault": "client",
+      "$metadata": {
+        "httpStatusCode": 403,
+        "requestId": "657aedc6-f0cb-4931-816e-647b1993a75c",
+        "attempts": 1,
+        "totalRetryDelay": 0
+      },
+      "name": "ExpiredToken",
+      "Type": "Sender",
+      "Code": "ExpiredToken",
+      "Error": {
+        "Type": "Sender",
+        "Code": "ExpiredToken",
+        "Message": "The security token included in the request is expired"
+      }
+    }
+[02:33:32 AM] ERROR: [withOnlineGuard] Online feature guard check failed
+    err: {
+      "type": "CloudFormationServiceException",
+      "message": "The security token included in the request is expired",
+      "stack":
+          ExpiredToken: The security token included in the request is expired
+              at ProtocolLib.getErrorSchemaOrThrowBaseException (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/ProtocolLib.js:63:1)
+              at AwsQueryProtocol.handleError (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:95:46)
+              at AwsQueryProtocol.deserializeResponse (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:65:1)
+              at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/schema/middleware/schemaDeserializationMiddleware.js:8:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/legacy-root-exports/middleware-http-signing/httpSigningMiddleware.js:17:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/retry/middleware-retry/retryMiddleware.js:28:48)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/client/middleware-logger/loggerMiddleware.js:3:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:133:30)
+              at async CfnService.withClient (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:111:20)
+      "$fault": "client",
+      "$metadata": {
+        "httpStatusCode": 403,
+        "requestId": "657aedc6-f0cb-4931-816e-647b1993a75c",
+        "attempts": 1,
+        "totalRetryDelay": 0
+      },
+      "name": "ExpiredToken",
+      "Type": "Sender",
+      "Code": "ExpiredToken",
+      "Error": {
+        "Type": "Sender",
+        "Code": "ExpiredToken",
+        "Message": "The security token included in the request is expired"
+      }
+    }

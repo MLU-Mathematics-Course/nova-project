@@ -12,3 +12,6 @@
 2026-12-04 01:47:27.569 [info] Trying device code flow... (read:user repo user:email workflow)
 2026-12-04 01:59:43.863 [error] Timed out
 2026-12-04 02:01:35.787 [info] Trying to retrieve PAT... (read:user repo user:email workflow)
+2026-12-04 02:33:30.276 [error] User Cancelled
+2026-12-04 02:33:59.286 [info] Getting sessions for read:user,repo,user:email,workflow...
+2026-12-04 02:33:59.286 [info] Got 0 sessions for read:user,repo,user:email,workflow...
