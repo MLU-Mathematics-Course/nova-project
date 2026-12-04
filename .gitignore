@@ -1,0 +1,7 @@
+.cache/
+sagemaker-code-editor-server-data/
+.claude/
+.kiro/
+__pycache__/
+*.pyc
+.local/state/
