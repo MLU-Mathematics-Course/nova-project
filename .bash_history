@@ -1,22 +1,3 @@
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/lmdb/node_modules/node-addon-api/tools/conversion.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/lmdb/node_modules/node-addon-api/tools/eslint-format.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/lmdb/open.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/lmdb/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/lmdb/read.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/lmdb/rollup.config.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/lmdb/util/remove-optional-deps.cjs
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/lmdb/util/set-optional-deps.cjs
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/lmdb/util/when.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/lmdb/write.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/minimist/example/parse.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/minimist/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/minimist/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/module-details-from-path/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/module-details-from-path/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ms/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ms/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/msgpackr/dist/index-no-eval.cjs
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/msgpackr/dist/index-no-eval.min.js
  create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/msgpackr/dist/index-no-eval.min.js.map
  create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/msgpackr/dist/index.js
  create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/msgpackr/dist/index.js.map
@@ -498,3 +479,22 @@ git push -u origin main
 git remote add origin https://github.com/MLU-Mathematics-Course/nova-project.git
 git branch -M main
 git push -u origin main
+echo ".cache/" >> .gitignore
+echo "sagemaker-code-editor-server-data/" >> .gitignore
+echo ".claude/" >> .gitignore
+echo ".kiro/" >> .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+echo ".local/state/" >> .gitignore
+ls -la .gitignore
+git add titan_experiment1.py nova_results.csv nova_results.json .gitignore
+git commit -m "Add experiment script and results"
+git push -u origin main
+git pull
+git pull --rebase
+git add .
+git commit -m "save local changes"
+git pull --rebase
+git stash
+git pull --rebase
+git stash pop
