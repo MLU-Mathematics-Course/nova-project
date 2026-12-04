@@ -116,3 +116,28 @@
 2026-12-04 02:33:54.327 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
 2026-12-04 02:33:54.330 [info] Extension installed successfully: ms-python.python file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
 2026-12-04 02:33:54.334 [info] Marked extension as removed ms-python.python-2026.2.0
+2026-12-04 02:44:20.709 [info] [169.255.255.1][46e3fbcf][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-12-04 02:44:20.936 [info] [169.255.255.1][c457d65d][ExtensionHostConnection] <365> Extension Host Process exited with code: 0, signal: null.
+2026-12-04 02:44:21.763 [info] [169.255.255.1][a906a89c][ManagementConnection] New connection established.
+2026-12-04 02:44:22.564 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-04 02:44:22.682 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-04 02:44:22.919 [info] [169.255.255.1][62699f06][ExtensionHostConnection] New connection established.
+2026-12-04 02:44:22.927 [info] [169.255.255.1][62699f06][ExtensionHostConnection] <19132> Launched Extension Host Process.
+2026-12-04 02:44:23.495 [info] [169.255.255.1][62699f06][ExtensionHostConnection] <19132> {
+  "serviceUrl": "https://open-vsx.org/vscode/gallery",
+  "itemUrl": "https://open-vsx.org/vscode/item",
+  "resourceUrlTemplate": "https://open-vsx.org/vscode/unpkg/{publisher}/{name}/{version}/{path}",
+  "extensionUrlTemplate": "https://open-vsx.org/vscode/gallery/{publisher}/{name}/latest",
+  "controlUrl": "",
+  "recommendationsUrl": "",
+  "nlsBaseUrl": "",
+  "publisherUrl": ""
+}
+
+2026-12-04 02:44:23.535 [info] [169.255.255.1][62699f06][ExtensionHostConnection] <19132> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-12-04 02:44:23.921 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-04 02:44:24.173 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-04 02:44:24.721 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-04 02:44:26.259 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-04 02:44:26.340 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
