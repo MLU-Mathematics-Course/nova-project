@@ -1214,3 +1214,57 @@
     '/home/sagemaker-user/*/.venv'
   ]
 }
+2026-12-04 02:40:43.596 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:40:43.607 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:40:43.608 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:40:43.608 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
+2026-12-04 02:40:43.609 [warning] [pet] Server mode exhausted, falling back to JSON CLI for refresh
+2026-12-04 02:40:43.622 [info] [pet] JSON CLI fallback refresh: /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet find --json /home/sagemaker-user --cache-directory /home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator --pipenv-executable pipenv --poetry-executable poetry --environment-directories /home/sagemaker-user/.venv --environment-directories /home/sagemaker-user/*/.venv
+2026-12-04 02:40:43.622 [error] [pet] JSON CLI fallback refresh failed: A system error occurred (spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT)
+2026-12-04 02:40:43.623 [error] [venv] Background initialization failed: [Error: spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet ENOENT
+	at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+	at onErrorNT (node:internal/child_process:483:16)
+	at process.processTicksAndRejections (node:internal/process/task_queues:89:21)] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  path: '/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python-env-tools/bin/pet',
+  spawnargs: [
+    'find',
+    '--json',
+    '/home/sagemaker-user',
+    '--cache-directory',
+    '/home/sagemaker-user/sagemaker-code-editor-server-data/data/User/globalStorage/ms-python.vscode-python-envs/pythonLocator',
+    '--pipenv-executable',
+    'pipenv',
+    '--poetry-executable',
+    'poetry',
+    '--environment-directories',
+    '/home/sagemaker-user/.venv',
+    '--environment-directories',
+    '/home/sagemaker-user/*/.venv'
+  ]
+}
