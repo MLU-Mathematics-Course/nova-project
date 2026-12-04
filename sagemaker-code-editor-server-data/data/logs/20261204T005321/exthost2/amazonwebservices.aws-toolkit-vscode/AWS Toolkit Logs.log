@@ -1,0 +1,44 @@
+2026-12-04 00:57:07.052 [info] Log level: info, beta=false
+2026-12-04 00:57:07.052 [info] endpoints: retrieving AWS endpoints data
+2026-12-04 00:57:07.052 [info] Telemetry product: AWS Toolkit For VS Code
+2026-12-04 00:57:07.224 [info] Telemetry clientId: 4b80d032-4b7b-47ad-b2f5-dfd895e33775
+2026-12-04 00:57:07.224 [info] Telemetry sessionId: c7b65dc2-107b-4181-80d9-4bc98bd6796c
+2026-12-04 00:57:07.349 [warning] AwsContext: no default region in credentials profile, falling back to us-east-1:
+2026-12-04 00:57:10.476 [info] OS: Linux x64 6.12.115-140.210.amzn2023.x86_64
+2026-12-04 00:57:10.476 [info] AWS SageMaker Code Editor extension host:  1.119.1
+2026-12-04 00:57:10.477 [info] AWS Toolkit:  3.101.0
+2026-12-04 00:57:10.477 [info] node: 22.22.1
+2026-12-04 00:57:10.566 [info] initialized 'submitFeedback' command with default feedback id: AWS Toolkit
+2026-12-04 00:57:10.838 [warning] Ec2MetadataClient failed to fetch token. If this is an EC2 environment, then Toolkit will fall back to IMDSv1: ProviderError: Unable to connect to instance metadata service [EINVAL]
+2026-12-04 00:57:11.154 [info] Remote debugging is initiated
+2026-12-04 00:57:11.154 [info] SMAI environment detected - starting user activity monitoring
+2026-12-04 00:57:11.248 [info] auth: Updating connection state of ecs:instance to authenticating
+2026-12-04 00:57:11.559 [info] auth: Updating connection state of ecs:instance to valid
+2026-12-04 00:57:11.711 [info] smus: SMUS Connection: Clearing all cached clients
+2026-12-04 00:57:11.711 [info] smus: Not in SageMaker Unified Studio remote environment, skipping user activity monitoring
+2026-12-04 00:57:12.270 [warning] command failed (not registered?): "aws.amazonq.refreshConnectionCallback"
+2026-12-04 00:57:13.644 [info] CloudFormation telemetry: choice=false, hasResponded=undefined, lastPromptDate=undefined
+2026-12-04 00:57:13.644 [info] using cloudformationLsp service configuration: default
+2026-12-04 00:57:13.644 [info] awsCfnLsp: Found CloudFormation LSP provider: RemoteLspServerProvider
+2026-12-04 00:57:13.899 [info] awsCfnLsp: Candidate versions: 1.14.0[darwin-arm64-24,darwin-x64-24,linux-arm64-24,linux-x64-24,linuxglib2.28-arm64-18,linuxglib2.28-x64-18,win32-arm64-24,windows-arm64-24,win32-x64-24,windows-x64-24], 1.12.0[darwin-arm64-24,darwin-x64-24,linux-arm64-24,linux-x64-24,linuxglib2.28-arm64-18,linuxglib2.28-x64-18,win32-arm64-24,windows-arm64-24,win32-x64-24,windows-x64-24]
+2026-12-04 00:57:13.899 [info] awsCfnLsp: Found GLIBCXX {"maxFound":"3.4.33","allAvailable":["3.4","3.4.1","3.4.2","3.4.3","3.4.4","3.4.5","3.4.6","3.4.7","3.4.8","3.4.9","3.4.10","3.4.11","3.4.12","3.4.13","3.4.14","3.4.15","3.4.16","3.4.17","3.4.18","3.4.19","3.4.20","3.4.21","3.4.22","3.4.23","3.4.24","3.4.25","3.4.26","3.4.27","3.4.28","3.4.29","3.4.30","3.4.31","3.4.32","3.4.33"]}
+2026-12-04 00:57:13.899 [info] awsCfnLsp: Creating CloudFormation LSP manifest for prod
+2026-12-04 00:57:16.065 [info] lsp: Finished preparing "cloudformation-languageserver" LSP server: '/home/sagemaker-user/.cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0'
+2026-12-04 00:57:16.390 [info] awsCfnLsp: Found CloudFormation LSP executable: /home/sagemaker-user/.cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/cfn-lsp-server-standalone.js
+2026-12-04 01:02:08.082 [error] Got Failed to get an Cognito identity for telemetry: TooManyRequestsException: Rate exceeded while initializing telemetry publisher
+2026-12-04 01:07:09.767 [error] Got Failed to get an Cognito identity for telemetry: TooManyRequestsException: Rate exceeded while initializing telemetry publisher
+2026-12-04 01:12:10.724 [error] Got Failed to get an Cognito identity for telemetry: TooManyRequestsException: Rate exceeded while initializing telemetry publisher
+2026-12-04 01:17:11.551 [error] Got Failed to get an Cognito identity for telemetry: TooManyRequestsException: Rate exceeded while initializing telemetry publisher
+2026-12-04 01:22:12.155 [error] Got Failed to get an Cognito identity for telemetry: TooManyRequestsException: Rate exceeded while initializing telemetry publisher
+2026-12-04 01:27:15.692 [error] notifications: Failed to fetch at endpoint: https://idetoolkits-hostedfiles.amazonaws.com/Notifications/VSCode/emergency/1.x.json, err: TypeError: Cannot read properties of undefined (reading 'headers')
+2026-12-04 01:27:40.188 [info] telemetry: sent batch (size=20)
+2026-12-04 01:27:40.357 [info] telemetry: sent batch (size=7)
+2026-12-04 01:32:40.535 [info] telemetry: sent batch (size=2)
+2026-12-04 01:37:40.708 [info] telemetry: sent batch (size=2)
+2026-12-04 01:47:15.693 [error] notifications: Failed to fetch at endpoint: https://idetoolkits-hostedfiles.amazonaws.com/Notifications/VSCode/emergency/1.x.json, err: TypeError: Cannot read properties of undefined (reading 'headers')
+2026-12-04 01:57:15.692 [error] notifications: Failed to fetch at endpoint: https://idetoolkits-hostedfiles.amazonaws.com/Notifications/VSCode/emergency/1.x.json, err: TypeError: Cannot read properties of undefined (reading 'headers')
+2026-12-04 01:57:48.695 [error] notifications: Failed to fetch at endpoint: https://idetoolkits-hostedfiles.amazonaws.com/Notifications/VSCode/emergency/1.x.json, err: TypeError: Cannot read properties of undefined (reading 'headers')
+2026-12-04 01:58:21.697 [error] notifications: Failed to fetch at endpoint: https://idetoolkits-hostedfiles.amazonaws.com/Notifications/VSCode/emergency/1.x.json, err: TypeError: Cannot read properties of undefined (reading 'headers')
+2026-12-04 01:58:54.700 [error] notifications: Failed to fetch at endpoint: https://idetoolkits-hostedfiles.amazonaws.com/Notifications/VSCode/emergency/1.x.json, err: TypeError: Cannot read properties of undefined (reading 'headers')
+2026-12-04 01:59:27.702 [error] notifications: Failed to fetch at endpoint: https://idetoolkits-hostedfiles.amazonaws.com/Notifications/VSCode/emergency/1.x.json, err: TypeError: Cannot read properties of undefined (reading 'headers')
+2026-12-04 01:59:27.703 [error] notifications: Unable to fetch emergency notifications: TypeError: Cannot read properties of undefined (reading 'headers')

@@ -1,0 +1,285 @@
+experiment,model_key,model_id,label,temperature,top_p,max_tokens,input_tokens,output_tokens,total_tokens,latency_ms,completion_reason,approx_cost_usd,output_text
+prompt_variations,lite,amazon.nova-lite-v1:0,vague,0.7,0.9,200,5,200,205,1926,max_tokens,4.83e-05,"Climate refers to the long-term patterns and averages of temperature, humidity, wind, and precipitation in a particular area. It is influenced by a variety of factors, including latitude, altitude, proximity to water, ocean currents, and atmospheric circulation patterns. Here are some key aspects of climate:
+
+### Components of Climate
+1. **Temperature**: Average temperatures can vary widely across different regions. Factors such as altitude and proximity to bodies of water play significant roles.
+   
+2. **Precipitation**: This includes rain, snow, sleet, and hail. Different regions receive varying amounts and types of precipitation, influencing local climates.
+
+3. **Humidity**: The amount of moisture in the air can affect comfort levels and ecosystem types.
+
+4. **Wind**: Wind patterns are crucial in determining climate. They can bring different air masses, affecting temperature and precipitation.
+
+5. **Seasonality**: Many regions experience distinct seasons, such as summer, winter, spring, and autumn, each with its own set"
+prompt_variations,lite,amazon.nova-lite-v1:0,detailed,0.7,0.9,200,25,150,175,885,end_turn,3.75e-05,"- **Burning of Fossil Fuels**: Since 1950, the widespread use of coal, oil, and natural gas for energy and transportation has significantly increased greenhouse gas emissions, primarily carbon dioxide (CO2), contributing to global warming.
+  
+- **Deforestation and Land Use Changes**: The expansion of agriculture, urbanization, and logging has led to large-scale deforestation, reducing the planet’s ability to absorb CO2 and increasing the release of stored carbon into the atmosphere.
+
+- **Industrial Processes and Agriculture**: Industrial activities, including cement production and chemical manufacturing, along with agricultural practices like rice cultivation and livestock farming, have increased emissions of potent greenhouse gases such as methane (CH4) and nitrous oxide (N2O)."
+prompt_variations,lite,amazon.nova-lite-v1:0,with_format_instruction,0.7,0.9,200,29,75,104,974,end_turn,1.974e-05,"CAUSE: Climate change is primarily caused by the increase in greenhouse gases, such as carbon dioxide, due to human activities like burning fossil fuels and deforestation.  
+EFFECT: This leads to global warming, which results in rising temperatures, extreme weather events, and shifting climate patterns.  
+SOLUTION: Transitioning to renewable energy sources and implementing sustainable practices can help mitigate climate change."
+prompt_variations,lite,amazon.nova-lite-v1:0,zero_shot,0.7,0.9,200,10,80,90,481,end_turn,1.98e-05,"The greenhouse effect is a natural process where certain gases in the Earth's atmosphere, such as carbon dioxide and methane, trap heat from the sun and prevent it from escaping back into space, keeping the planet warm enough to sustain life. However, human activities such as burning fossil fuels and deforestation have increased the amount of these gases in the atmosphere, leading to an enhanced greenhouse effect and global warming."
+prompt_variations,lite,amazon.nova-lite-v1:0,few_shot,0.7,0.9,200,51,58,109,670,end_turn,1.698e-05,"The greenhouse effect occurs when certain gases in Earth's atmosphere trap heat, preventing it from escaping into space and leading to a rise in global temperatures. This natural process is essential for maintaining life, but human activities have increased greenhouse gas concentrations, intensifying the effect and contributing to climate change."
+temperature,lite,amazon.nova-lite-v1:0,temp_0.1_s0,0.1,0.9,80,17,17,34,454,end_turn,5.1e-06,"At Morning Fog, we brew the perfect blend to clear away your morning mist."
+temperature,lite,amazon.nova-lite-v1:0,temp_0.1_s1,0.1,0.9,80,17,24,41,385,end_turn,6.78e-06,"At Morning Fog, we serve the perfect brew to help you rise and shine through the mist of a new day."
+temperature,lite,amazon.nova-lite-v1:0,temp_0.1_s2,0.1,0.9,80,17,17,34,333,end_turn,5.1e-06,"At Morning Fog, we brew the perfect blend to clear away your morning mist."
+temperature,lite,amazon.nova-lite-v1:0,temp_0.3_s0,0.3,0.9,80,17,18,35,443,end_turn,5.34e-06,"""At Morning Fog, we brew the perfect blend to clear away your morning mist."""
+temperature,lite,amazon.nova-lite-v1:0,temp_0.3_s1,0.3,0.9,80,17,17,34,392,end_turn,5.1e-06,"At Morning Fog, we serve the perfect brew to clear away your morning mist."
+temperature,lite,amazon.nova-lite-v1:0,temp_0.3_s2,0.3,0.9,80,17,17,34,319,end_turn,5.1e-06,"At Morning Fog, we brew the perfect blend to clear away your morning mist."
+temperature,lite,amazon.nova-lite-v1:0,temp_0.7_s0,0.7,0.9,80,17,17,34,408,end_turn,5.1e-06,"At Morning Fog, we brew the perfect blend to clear away your morning mist."
+temperature,lite,amazon.nova-lite-v1:0,temp_0.7_s1,0.7,0.9,80,17,17,34,359,end_turn,5.1e-06,"At Morning Fog, we brew the perfect cup to clear away your morning mist."
+temperature,lite,amazon.nova-lite-v1:0,temp_0.7_s2,0.7,0.9,80,17,17,34,420,end_turn,5.1e-06,"At Morning Fog, we serve the perfect brew to clear away your morning mist."
+temperature,lite,amazon.nova-lite-v1:0,temp_1.0_s0,1.0,0.9,80,17,27,44,397,end_turn,7.5e-06,"""Start your day with a sip of the mysterious Morning Fog, where every cup is a journey through nature's earliest veil."""
+temperature,lite,amazon.nova-lite-v1:0,temp_1.0_s1,1.0,0.9,80,17,17,34,411,end_turn,5.1e-06,"At Morning Fog, we brew the perfect cup to clear away your morning mist."
+temperature,lite,amazon.nova-lite-v1:0,temp_1.0_s2,1.0,0.9,80,17,22,39,458,end_turn,6.3e-06,"""Start your day with a cup of magic at Morning Fog, where every sip is a misty adventure."""
+max_tokens,lite,amazon.nova-lite-v1:0,max_10,0.5,0.9,10,23,10,33,319,max_tokens,3.78e-06,"### History of the Internet
+
+#### 1"
+max_tokens,lite,amazon.nova-lite-v1:0,max_30,0.5,0.9,30,23,30,53,465,max_tokens,8.58e-06,"The history of the internet spans several decades, evolving from a military project to a global network that powers modern cloud computing. Here's an overview of"
+max_tokens,lite,amazon.nova-lite-v1:0,max_80,0.5,0.9,80,23,80,103,637,max_tokens,2.058e-05,"### History of the Internet
+
+#### Origins (1960s)
+- **ARPANET**:
+  - Initiated by the U.S. Department of Defense's Advanced Research Projects Agency (ARPA).
+  - Launched in 1969, connecting four universities.
+  - Aimed to create a robust communication network that could withstand potential nuclear attacks.
+
+#### Development"
+max_tokens,lite,amazon.nova-lite-v1:0,max_200,0.5,0.9,200,23,200,223,1072,max_tokens,4.938e-05,"### History of the Internet
+
+#### 1960s: Origins
+- **ARPANET**: The precursor to the internet was ARPANET, developed by the U.S. Department of Defense's Advanced Research Projects Agency (ARPA). It was created in 1969 to facilitate communication among research institutions.
+- **Packet Switching**: ARPANET used packet switching, a method of transmitting data in small packets over a network.
+
+#### 1970s: Development
+- **TCP/IP Protocol**: In 1973, Vint Cerf and Bob Kahn developed the Transmission Control Protocol (TCP) and Internet Protocol (IP), which became the foundational protocols for the internet.
+- **Expansion**: ARPANET grew, connecting more universities and research institutions.
+
+#### 1980s: Growth and Standardization
+- **Domain Name System (DNS)**: Introduced in 1983, DNS allowed for easier navigation"
+max_tokens,lite,amazon.nova-lite-v1:0,max_500,0.5,0.9,500,23,500,523,2432,max_tokens,0.00012138,"### History of the Internet
+
+#### Origins (1960s)
+- **ARPANET**: 
+  - Initiated by the U.S. Department of Defense's Advanced Research Projects Agency (ARPA) in 1969.
+  - Aimed to create a decentralized network for secure communication.
+  - First successful message sent between UCLA and Stanford Research Institute.
+
+#### Development (1970s-1980s)
+- **Transmission Control Protocol/Internet Protocol (TCP/IP)**:
+  - Developed in the 1970s, became the standard for communication in 1983.
+- **Domain Name System (DNS)**:
+  - Introduced in 1983 to simplify the process of finding IP addresses.
+- **ARPANET Expansion**:
+  - Growth of networks beyond ARPANET, leading to the creation of the Internet.
+
+#### The World Wide Web (1990s)
+- **Tim Berners-Lee**:
+  - Developed the World Wide Web in 1989 at CERN.
+  - Introduced HTML, HTTP, and the first web browser, WorldWideWeb.
+- **Commercialization**:
+  - Internet becomes accessible to the public, leading to the rise of commercial services.
+
+#### Dot-Com Boom (Late 1990s-Early 2000s)
+- **Rapid Growth**:
+  - Emergence of internet companies and services.
+  - Dot-com bubble forms and bursts in 2000.
+
+#### Web 2.0 (2000s)
+- **Interactive Content**:
+  - Rise of social media, blogs, and user-generated content.
+  - Platforms like Facebook, YouTube, and Twitter emerge.
+
+#### Mobile Internet (2010s)
+- **Smartphones**:
+  - Increased mobile internet usage with the advent of smartphones.
+  - Development of mobile apps and services.
+
+#### Cloud Computing (2010s-Present)
+- **Definition**:
+  - Cloud computing refers to the delivery of computing services over the internet.
+- **Key Players**:
+  - Companies like Amazon Web Services (AWS), Microsoft Azure, and Google Cloud.
+- **Benefits**:
+  - Scalability, flexibility, and cost-effectiveness.
+- **Current Trends**:
+  - Edge computing, serverless architecture, and increased focus on"
+data_types,lite,amazon.nova-lite-v1:0,plain_prose,0.3,0.9,200,59,18,77,500,end_turn,7.86e-06,"The Amazon rainforest, a vital source of oxygen and biodiversity, is endangered by deforestation."
+data_types,lite,amazon.nova-lite-v1:0,json,0.3,0.9,200,130,200,330,1292,max_tokens,5.58e-05,"To extract the customer name and total order value from the given JSON, you can follow these steps:
+
+1. Parse the JSON to access its contents.
+2. Extract the customer's name from the nested ""customer"" object.
+3. Calculate the total order value by summing up the value of each item and adding the shipping cost.
+
+Here is a Python script to achieve this:
+
+```python
+import json
+
+# Given JSON data
+json_data = '''
+{
+  ""order_id"": ""ORD-9921"",
+  ""customer"": {
+    ""name"": ""Alice Nguyen"",
+    ""tier"": ""gold""
+  },
+  ""items"": [
+    {
+      ""sku"": ""A1"",
+      ""qty"": 2,
+      ""unit_price"": 14.99
+    },
+    {
+      ""sku"": ""B7"",
+      ""qty"": 1,
+      ""unit_price"": 39.0
+    }
+  ],"
+data_types,lite,amazon.nova-lite-v1:0,csv,0.3,0.9,200,70,31,101,477,end_turn,1.164e-05,Widget B had the highest revenue with a total of $1124.55 (45 units * $24.99).
+data_types,lite,amazon.nova-lite-v1:0,code,0.3,0.9,200,72,200,272,905,max_tokens,5.232e-05,"Sure, let's break down what this Python function does in simple terms.
+
+The function is named `fib`, and it calculates the `n`-th number in the Fibonacci sequence. The Fibonacci sequence is a series of numbers where each number is the sum of the two preceding ones, usually starting with 0 and 1. For example, the sequence starts like this: 0, 1, 1, 2, 3, 5, 8, 13, and so on.
+
+Here's a step-by-step explanation of what the function does:
+
+1. **Function Definition and Parameters**:
+   - The function `fib` takes two parameters:
+     - `n`: This is the position in the Fibonacci sequence that you want to find.
+     - `memo`: This is a dictionary used to store previously calculated Fibonacci numbers to avoid redundant calculations. It has a default value of an empty dictionary `{}`.
+
+2. **Base Cases**:"
+data_types,lite,amazon.nova-lite-v1:0,text_table,0.3,0.9,200,114,20,134,547,end_turn,1.164e-05,"New York has the highest population density with 10,647 people per km²."
+data_types,lite,amazon.nova-lite-v1:0,non_english,0.3,0.9,200,35,14,49,317,end_turn,5.46e-06,Artificial intelligence is transforming the way companies operate and make strategic decisions.
+micro_vs_lite,micro,amazon.nova-micro-v1:0,micro_prompt_0,0.5,0.9,300,7,17,24,461,end_turn,2.63e-06,"Machine Learning Flows,
+Data Trains Thoughts in New Ways,
+Smart Minds Grow."
+micro_vs_lite,lite,amazon.nova-lite-v1:0,lite_prompt_0,0.5,0.9,300,7,15,22,356,end_turn,4.02e-06,"Silent data streams
+Algorithms find the light
+Machine minds awake."
+micro_vs_lite,micro,amazon.nova-micro-v1:0,micro_prompt_1,0.5,0.9,300,35,236,271,1239,end_turn,3.426e-05,"Subject: Re: Order #4521 Update and Apology
+
+Dear [Customer's Name],
+
+Thank you for reaching out to us and for your patience thus far. I sincerely apologize for the delay you've experienced with your order #4521. We understand how frustrating it can be to wait longer than expected, and I want to assure you that we are committed to resolving this issue promptly.
+
+We are currently investigating the status of your order and will provide you with a detailed update as soon as possible. In the meantime, if there is anything specific you need or any further information you require, please do not hesitate to let us know.
+
+To make things right, we would like to offer you [insert compensation, if applicable, e.g., a discount on your next purchase, a partial refund, etc.] as a token of our appreciation for your understanding and patience.
+
+Thank you for your continued trust in our services. We value your business and are dedicated to ensuring a positive experience for you.
+
+Best regards,
+
+[Your Full Name]  
+[Your Position]  
+[Company Name]  
+[Contact Information]  
+[Website URL]"
+micro_vs_lite,lite,amazon.nova-lite-v1:0,lite_prompt_1,0.5,0.9,300,35,204,239,1866,end_turn,5.106e-05,"Subject: Update on Your Order #4521
+
+Dear [Customer's Name],
+
+Thank you for reaching out to us, and I'm sorry to hear about your frustration regarding the delay in receiving your order #4521.
+
+I understand how important it is for you to receive your items in a timely manner, and I sincerely apologize for any inconvenience this delay may have caused.
+
+To assist you further, I have checked the status of your order and will provide you with an update as soon as possible. In the meantime, if you could kindly provide any additional information, such as your shipping address or preferred contact number, it would help us to expedite the resolution of this issue.
+
+Your satisfaction is our top priority, and we are committed to ensuring that you receive your order as quickly as possible. We truly appreciate your patience and understanding.
+
+Thank you for your continued support.
+
+Best regards,
+
+[Your Full Name]  
+[Your Position]  
+[Your Contact Information]  
+[Company Name]"
+micro_vs_lite,micro,amazon.nova-micro-v1:0,micro_prompt_2,0.5,0.9,300,24,232,256,820,end_turn,3.332e-05,"Given the premises:
+
+1. All mammals are warm-blooded.
+2. Whales are mammals.
+
+We can conclude that whales are warm-blooded. 
+
+Here's the reasoning step-by-step:
+
+1. **Identify the categories**:
+   - Mammals are a category of animals.
+   - Warm-blooded animals are a category of animals.
+
+2. **Understand the relationship**:
+   - The first premise states that all members of the category ""mammals"" belong to the category ""warm-blooded animals."" This means if something is a mammal, it must also be warm-blooded.
+
+3. **Apply the specific instance**:
+   - The second premise tells us that whales are members of the category ""mammals.""
+
+4. **Logical deduction**:
+   - Since whales are mammals and all mammals are warm-blooded, it follows logically that whales must be warm-blooded.
+
+Therefore, based on the given information, we can conclude that whales are warm-blooded. This conclusion is derived through the application of a general rule (all mammals are warm-blooded) to a specific instance (whales are mammals)."
+micro_vs_lite,lite,amazon.nova-lite-v1:0,lite_prompt_2,0.5,0.9,300,24,157,181,1139,end_turn,3.912e-05,"Given the premises:
+
+1. All mammals are warm-blooded.
+2. Whales are mammals.
+
+We can conclude that whales are warm-blooded. 
+
+Here's the reasoning:
+
+- The first premise states that being warm-blooded is a characteristic of all mammals.
+- The second premise tells us that whales belong to the category of mammals.
+- Therefore, by the property of transitivity in logic, if whales are mammals and all mammals are warm-blooded, it follows that whales must also be warm-blooded.
+
+This conclusion is based on the logical structure known as a syllogism, which is a form of deductive reasoning where a conclusion is drawn from two given or assumed propositions (premises). In this case, the conclusion logically follows from the premises provided."
+micro_vs_lite,micro,amazon.nova-micro-v1:0,micro_prompt_3,0.5,0.9,300,21,300,321,1200,max_tokens,4.273e-05,"To solve the problem of finding the two numbers in a list of integers that sum closest to zero, we can use a nested loop to compare each pair of numbers. However, this approach is not efficient for large lists because it has a time complexity of \(O(n^2)\). Instead, we can use a more efficient approach that leverages sorting and a single pass through the list.
+
+Here's a Python function that implements this efficient approach:
+
+```python
+def closest_to_zero_sum(nums):
+    if len(nums) < 2:
+        return None
+
+    # Sort the list of numbers
+    nums.sort()
+
+    # Initialize variables to track the closest sum and the pair of numbers
+    closest_sum = float('inf')
+    closest_pair = None
+
+    # Use a two-pointer technique
+    left = 0
+    right = len(nums) - 1
+
+    while left < right:
+        current_sum = nums[left] + nums[right]
+        
+        # If the absolute value of the current sum is closer to zero than the previous closest sum
+        if abs(current_sum) < abs(closest_sum):
+            closest_sum = current_sum
+            closest_pair = (nums[left], nums[right])
+        
+        # Move the pointers based on the current sum
+        if current_sum < 0:
+            left"
+micro_vs_lite,lite,amazon.nova-lite-v1:0,lite_prompt_3,0.5,0.9,300,21,300,321,1203,max_tokens,7.326e-05,"To solve the problem of finding two numbers in a list that sum closest to zero, we can use a two-pointer approach. This method is efficient and works well with sorted lists. Here's a step-by-step explanation and the corresponding Python function:
+
+### Steps:
+1. **Sort the List**: Start by sorting the list of integers. This helps in efficiently finding pairs that sum to a target value (in this case, zero).
+2. **Initialize Pointers**: Use two pointers, one starting at the beginning (`left`) and the other at the end (`right`) of the sorted list.
+3. **Iterate Through the List**:
+    - Compute the sum of the values at the `left` and `right` pointers.
+    - If the sum is zero, you have found the pair and can return it immediately.
+    - If the sum is less than zero, move the `left` pointer to the right to increase the sum.
+    - If the sum is greater than zero, move the `right` pointer to the left to decrease the sum.
+4. **Track the Closest Pair**: Keep track of the pair that gives the sum closest to zero.
+5. **Return the Closest Pair**: After iterating through the list, return the pair that has the smallest absolute difference from zero.
+
+Here's the Python function implementing the above logic:
+
+```python
+def two_numbers_closest_to_zero(nums):
+    # Edge"

@@ -1,0 +1,238 @@
+2026-12-04 00:57:06.378 [info] [main] Log level: Info
+2026-12-04 00:57:06.378 [info] [main] Validating found git in: "git"
+2026-12-04 00:57:06.378 [info] [main] Using git "2.43.0" from "git"
+2026-12-04 00:57:06.378 [info] [Model][doInitialScan] Initial repository scan started
+2026-12-04 00:57:06.378 [info] > git rev-parse --show-toplevel [117ms]
+2026-12-04 00:57:06.378 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 00:57:06.378 [info] > git rev-parse --show-toplevel [13ms]
+2026-12-04 00:57:06.378 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 00:57:06.378 [info] > git rev-parse --show-toplevel [2ms]
+2026-12-04 00:57:06.378 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 00:57:06.378 [info] > git rev-parse --show-toplevel [2ms]
+2026-12-04 00:57:06.378 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 00:57:06.378 [info] > git rev-parse --show-toplevel [2ms]
+2026-12-04 00:57:06.378 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 00:57:06.378 [info] > git rev-parse --show-toplevel [4ms]
+2026-12-04 00:57:06.378 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 00:57:06.378 [info] > git rev-parse --show-toplevel [2ms]
+2026-12-04 00:57:06.378 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 00:57:06.378 [info] > git rev-parse --show-toplevel [2ms]
+2026-12-04 00:57:06.378 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 00:57:06.378 [info] > git rev-parse --show-toplevel [15ms]
+2026-12-04 00:57:06.378 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 00:57:06.378 [info] > git rev-parse --show-toplevel [2ms]
+2026-12-04 00:57:06.379 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 00:57:06.379 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-12-04 00:57:20.922 [info] > git rev-parse --show-toplevel [5ms]
+2026-12-04 00:57:20.922 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 00:57:21.839 [info] > git rev-parse --show-toplevel [5ms]
+2026-12-04 00:57:21.839 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 01:09:36.492 [info] > git rev-parse --show-toplevel [6ms]
+2026-12-04 01:09:36.493 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 01:19:07.745 [info] > git rev-parse --show-toplevel [3ms]
+2026-12-04 01:19:07.745 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 01:30:23.415 [info] > git rev-parse --show-toplevel [13ms]
+2026-12-04 01:30:23.416 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 01:32:16.486 [info] > git rev-parse --show-toplevel [2ms]
+2026-12-04 01:32:16.486 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 01:32:20.110 [info] > git rev-parse --show-toplevel [1ms]
+2026-12-04 01:32:20.110 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 01:32:22.266 [info] > git rev-parse --show-toplevel [2ms]
+2026-12-04 01:32:22.266 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 01:33:50.702 [info] > git rev-parse --show-toplevel [26ms]
+2026-12-04 01:33:50.702 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 01:35:36.888 [info] > git rev-parse --show-toplevel [4ms]
+2026-12-04 01:35:36.888 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 01:38:24.396 [info] > git rev-parse --show-toplevel [3ms]
+2026-12-04 01:38:24.396 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 01:44:40.780 [info] > git rev-parse --show-toplevel [1ms]
+2026-12-04 01:44:40.780 [info] fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-12-04 01:47:24.029 [info] > git rev-parse --show-toplevel [1ms]
+2026-12-04 01:47:24.048 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [4ms]
+2026-12-04 01:47:24.144 [info] [Model][openRepository] Opened repository (path): /home/sagemaker-user
+2026-12-04 01:47:24.144 [info] [Model][openRepository] Opened repository (real path): /home/sagemaker-user
+2026-12-04 01:47:24.144 [info] [Model][openRepository] Opened repository (kind): repository
+2026-12-04 01:47:24.179 [info] > git config --get commit.template [1ms]
+2026-12-04 01:47:24.179 [info] > git config --get --local core.virtualfilesystem [17ms]
+2026-12-04 01:47:24.179 [warning] [Git][config] git config failed: Failed to execute git
+2026-12-04 01:47:24.197 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-12-04 01:47:24.234 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-12-04 01:47:24.260 [info] > git status -z -uall [50ms]
+2026-12-04 01:47:25.473 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1054ms]
+2026-12-04 01:47:25.489 [info] > git config --get --local branch.main.vscode-merge-base [5ms]
+2026-12-04 01:47:25.489 [warning] [Git][config] git config failed: Failed to execute git
+2026-12-04 01:47:25.503 [info] > git config --get commit.template [31ms]
+2026-12-04 01:47:25.521 [info] > git reflog main --grep-reflog=branch: Created from *. [18ms]
+2026-12-04 01:47:25.534 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [16ms]
+2026-12-04 01:47:25.578 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [44ms]
+2026-12-04 01:47:25.578 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-12-04 01:47:25.578 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-12-04 01:47:25.580 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2026-12-04 01:47:25.595 [info] > git status -z -uall [46ms]
+2026-12-04 01:47:26.303 [info] > git check-ignore -v -z --stdin [2ms]
+2026-12-04 01:47:29.669 [info] > git config --get commit.template [15ms]
+2026-12-04 01:47:29.670 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 01:47:29.702 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 01:47:29.713 [info] > git status -z -uall [31ms]
+2026-12-04 02:01:20.820 [info] > git config --get commit.template [2ms]
+2026-12-04 02:01:20.836 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-12-04 02:01:20.869 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-12-04 02:01:20.880 [info] > git status -z -uall [33ms]
+2026-12-04 02:01:25.996 [info] > git config --get commit.template [13ms]
+2026-12-04 02:01:25.997 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-12-04 02:01:26.032 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2026-12-04 02:01:26.037 [info] > git status -z -uall [28ms]
+2026-12-04 02:01:31.143 [info] > git config --get commit.template [2ms]
+2026-12-04 02:01:31.156 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:01:31.188 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:01:31.204 [info] > git status -z -uall [37ms]
+2026-12-04 02:01:36.284 [info] > git config --get commit.template [2ms]
+2026-12-04 02:01:36.297 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-12-04 02:01:36.331 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:01:36.349 [info] > git status -z -uall [39ms]
+2026-12-04 02:02:37.015 [info] > git config --get commit.template [3ms]
+2026-12-04 02:02:37.043 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:02:37.078 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2026-12-04 02:02:37.088 [info] > git status -z -uall [31ms]
+2026-12-04 02:02:42.195 [info] > git config --get commit.template [15ms]
+2026-12-04 02:02:42.195 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:02:42.230 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-12-04 02:02:42.242 [info] > git status -z -uall [34ms]
+2026-12-04 02:02:47.348 [info] > git config --get commit.template [4ms]
+2026-12-04 02:02:47.362 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-12-04 02:02:47.393 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-12-04 02:02:47.409 [info] > git status -z -uall [36ms]
+2026-12-04 02:02:52.481 [info] > git config --get commit.template [2ms]
+2026-12-04 02:02:52.494 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:02:52.526 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-12-04 02:02:52.537 [info] > git status -z -uall [32ms]
+2026-12-04 02:02:57.608 [info] > git config --get commit.template [2ms]
+2026-12-04 02:02:57.621 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:02:57.652 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:02:57.665 [info] > git status -z -uall [33ms]
+2026-12-04 02:03:02.760 [info] > git config --get commit.template [20ms]
+2026-12-04 02:03:02.770 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [13ms]
+2026-12-04 02:03:02.858 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2026-12-04 02:03:02.891 [info] > git status -z -uall [88ms]
+2026-12-04 02:03:08.012 [info] > git config --get commit.template [2ms]
+2026-12-04 02:03:08.030 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:03:08.065 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:03:08.072 [info] > git status -z -uall [28ms]
+2026-12-04 02:03:13.183 [info] > git config --get commit.template [2ms]
+2026-12-04 02:03:13.200 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:03:13.249 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-12-04 02:03:13.269 [info] > git status -z -uall [44ms]
+2026-12-04 02:03:18.393 [info] > git config --get commit.template [13ms]
+2026-12-04 02:03:18.394 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:03:18.426 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:03:18.440 [info] > git status -z -uall [35ms]
+2026-12-04 02:03:23.526 [info] > git config --get commit.template [14ms]
+2026-12-04 02:03:23.527 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:03:23.556 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2026-12-04 02:03:23.590 [info] > git status -z -uall [55ms]
+2026-12-04 02:03:28.661 [info] > git config --get commit.template [2ms]
+2026-12-04 02:03:28.674 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:03:28.706 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:03:28.713 [info] > git status -z -uall [27ms]
+2026-12-04 02:03:33.794 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-12-04 02:03:33.794 [info] > git config --get commit.template [15ms]
+2026-12-04 02:03:33.827 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-12-04 02:03:33.846 [info] > git status -z -uall [41ms]
+2026-12-04 02:03:38.918 [info] > git config --get commit.template [2ms]
+2026-12-04 02:03:38.934 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-12-04 02:03:38.971 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-12-04 02:03:38.984 [info] > git status -z -uall [35ms]
+2026-12-04 02:03:44.101 [info] > git config --get commit.template [15ms]
+2026-12-04 02:03:44.102 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:03:44.137 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]
+2026-12-04 02:03:44.165 [info] > git status -z -uall [52ms]
+2026-12-04 02:03:50.024 [info] > git config --get commit.template [26ms]
+2026-12-04 02:03:50.025 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:03:50.058 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:03:50.063 [info] > git status -z -uall [26ms]
+2026-12-04 02:03:55.143 [info] > git config --get commit.template [2ms]
+2026-12-04 02:03:55.161 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-12-04 02:03:55.194 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-12-04 02:03:55.200 [info] > git status -z -uall [27ms]
+2026-12-04 02:04:01.062 [info] > git config --get commit.template [3ms]
+2026-12-04 02:04:01.082 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-12-04 02:04:01.120 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2026-12-04 02:04:01.138 [info] > git status -z -uall [41ms]
+2026-12-04 02:04:06.277 [info] > git config --get commit.template [13ms]
+2026-12-04 02:04:06.279 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-12-04 02:04:06.313 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-12-04 02:04:06.318 [info] > git status -z -uall [27ms]
+2026-12-04 02:04:11.403 [info] > git config --get commit.template [14ms]
+2026-12-04 02:04:11.403 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-12-04 02:04:11.435 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:04:11.443 [info] > git status -z -uall [29ms]
+2026-12-04 02:04:16.510 [info] > git config --get commit.template [2ms]
+2026-12-04 02:04:16.523 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:04:16.558 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:04:16.562 [info] > git status -z -uall [27ms]
+2026-12-04 02:04:21.636 [info] > git config --get commit.template [1ms]
+2026-12-04 02:04:21.669 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [21ms]
+2026-12-04 02:04:21.703 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:04:21.708 [info] > git status -z -uall [27ms]
+2026-12-04 02:04:26.781 [info] > git config --get commit.template [2ms]
+2026-12-04 02:04:26.795 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:04:26.827 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-12-04 02:04:26.837 [info] > git status -z -uall [30ms]
+2026-12-04 02:04:31.913 [info] > git config --get commit.template [14ms]
+2026-12-04 02:04:31.914 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:04:31.946 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:04:31.951 [info] > git status -z -uall [27ms]
+2026-12-04 02:04:37.018 [info] > git config --get commit.template [2ms]
+2026-12-04 02:04:37.031 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-12-04 02:04:37.064 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-12-04 02:04:37.069 [info] > git status -z -uall [26ms]
+2026-12-04 02:04:42.169 [info] > git config --get commit.template [1ms]
+2026-12-04 02:04:42.182 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:04:42.215 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:04:42.227 [info] > git status -z -uall [33ms]
+2026-12-04 02:04:47.336 [info] > git config --get commit.template [13ms]
+2026-12-04 02:04:47.343 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2026-12-04 02:04:47.376 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:04:47.387 [info] > git status -z -uall [32ms]
+2026-12-04 02:04:52.470 [info] > git config --get commit.template [16ms]
+2026-12-04 02:04:52.471 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:04:52.502 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-12-04 02:04:52.514 [info] > git status -z -uall [32ms]
+2026-12-04 02:04:57.588 [info] > git config --get commit.template [1ms]
+2026-12-04 02:04:57.600 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-12-04 02:04:57.633 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:04:57.638 [info] > git status -z -uall [26ms]
+2026-12-04 02:05:02.806 [info] > git config --get commit.template [43ms]
+2026-12-04 02:05:02.815 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [12ms]
+2026-12-04 02:05:02.941 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]
+2026-12-04 02:05:02.988 [info] > git status -z -uall [141ms]
+2026-12-04 02:05:08.197 [info] > git config --get commit.template [38ms]
+2026-12-04 02:05:08.200 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [12ms]
+2026-12-04 02:05:08.281 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-12-04 02:05:08.314 [info] > git status -z -uall [95ms]
+2026-12-04 02:05:13.480 [info] > git config --get commit.template [15ms]
+2026-12-04 02:05:13.481 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-12-04 02:05:13.524 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-12-04 02:05:13.534 [info] > git status -z -uall [40ms]

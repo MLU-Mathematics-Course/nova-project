@@ -1,0 +1,170 @@
+2026-12-04 01:01:07.227 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 6 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='untitled:Untitled-1'), range=12:5-12:5, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+                                ~~~~~~~^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 699, in code_action
+    extract_variable_changes = text_edit_utils.lsp_document_changes(
+        server.workspace, extract_variable_refactoring
+    )
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/text_edit_utils.py", line 48, in lsp_document_changes
+    return [
+           ^
+    ...<2 lines>...
+    ]
+    ^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/text_edit_utils.py", line 85, in lsp_text_document_edits
+    else document.source
+         ^^^^^^^^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/workspace/text_document.py", line 181, in source
+    with io.open(self.path, "r", encoding="utf-8") as f:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sagemaker-user/Untitled-1'
+
+2026-12-04 01:01:07.231 [info] [Error - 1:01:07 AM] Request textDocument/codeAction failed.
+2026-12-04 01:01:07.231 [info]   Message: FileNotFoundError: [Errno 2] No such file or directory: '/home/sagemaker-user/Untitled-1'
+  Code: -32603 
+[object Object]
+2026-12-04 01:09:17.511 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 9 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='untitled:Untitled-1'), range=16:71-16:71, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+                                ~~~~~~~^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 699, in code_action
+    extract_variable_changes = text_edit_utils.lsp_document_changes(
+        server.workspace, extract_variable_refactoring
+    )
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/text_edit_utils.py", line 48, in lsp_document_changes
+    return [
+           ^
+    ...<2 lines>...
+    ]
+    ^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/text_edit_utils.py", line 85, in lsp_text_document_edits
+    else document.source
+         ^^^^^^^^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/workspace/text_document.py", line 181, in source
+    with io.open(self.path, "r", encoding="utf-8") as f:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sagemaker-user/Untitled-1'
+
+2026-12-04 01:09:17.511 [info] [Error - 1:09:17 AM] Request textDocument/codeAction failed.
+2026-12-04 01:09:17.511 [info]   Message: FileNotFoundError: [Errno 2] No such file or directory: '/home/sagemaker-user/Untitled-1'
+  Code: -32603 
+[object Object]
+2026-12-04 01:09:22.697 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 11 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='untitled:Untitled-1'), range=23:39-23:39, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+                                ~~~~~~~^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 723, in code_action
+    extract_function_changes = text_edit_utils.lsp_document_changes(
+        server.workspace, extract_function_refactoring
+    )
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/text_edit_utils.py", line 48, in lsp_document_changes
+    return [
+           ^
+    ...<2 lines>...
+    ]
+    ^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/text_edit_utils.py", line 85, in lsp_text_document_edits
+    else document.source
+         ^^^^^^^^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/workspace/text_document.py", line 181, in source
+    with io.open(self.path, "r", encoding="utf-8") as f:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sagemaker-user/Untitled-1'
+
+2026-12-04 01:09:22.698 [info] [Error - 1:09:22 AM] Request textDocument/codeAction failed.
+2026-12-04 01:09:22.699 [info]   Message: FileNotFoundError: [Errno 2] No such file or directory: '/home/sagemaker-user/Untitled-1'
+  Code: -32603 
+[object Object]
+2026-12-04 01:09:26.696 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 13 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='untitled:Untitled-1'), range=26:12-26:12, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+                                ~~~~~~~^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 723, in code_action
+    extract_function_changes = text_edit_utils.lsp_document_changes(
+        server.workspace, extract_function_refactoring
+    )
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/text_edit_utils.py", line 48, in lsp_document_changes
+    return [
+           ^
+    ...<2 lines>...
+    ]
+    ^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/text_edit_utils.py", line 85, in lsp_text_document_edits
+    else document.source
+         ^^^^^^^^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/workspace/text_document.py", line 181, in source
+    with io.open(self.path, "r", encoding="utf-8") as f:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sagemaker-user/Untitled-1'
+
+2026-12-04 01:09:26.697 [info] [Error - 1:09:26 AM] Request textDocument/codeAction failed.
+2026-12-04 01:09:26.697 [info]   Message: FileNotFoundError: [Errno 2] No such file or directory: '/home/sagemaker-user/Untitled-1'
+  Code: -32603 
+[object Object]
+2026-12-04 01:09:28.490 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 15 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='untitled:Untitled-1'), range=2:20-2:20, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+                                ~~~~~~~^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 699, in code_action
+    extract_variable_changes = text_edit_utils.lsp_document_changes(
+        server.workspace, extract_variable_refactoring
+    )
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/text_edit_utils.py", line 48, in lsp_document_changes
+    return [
+           ^
+    ...<2 lines>...
+    ]
+    ^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/jedi_language_server/text_edit_utils.py", line 85, in lsp_text_document_edits
+    else document.source
+         ^^^^^^^^^^^^^^^
+  File "/opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/lib/jedilsp/pygls/workspace/text_document.py", line 181, in source
+    with io.open(self.path, "r", encoding="utf-8") as f:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sagemaker-user/Untitled-1'
+
+2026-12-04 01:09:28.492 [info] [Error - 1:09:28 AM] Request textDocument/codeAction failed.
+2026-12-04 01:09:28.492 [info]   Message: FileNotFoundError: [Errno 2] No such file or directory: '/home/sagemaker-user/Untitled-1'
+  Code: -32603 
+[object Object]
+2026-12-04 01:09:36.587 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "17"
+
+2026-12-04 01:09:36.937 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "20"
+
+2026-12-04 01:30:23.473 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "41"
+
+2026-12-04 01:30:23.778 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "43"
+
+2026-12-04 01:35:37.226 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "47"
+

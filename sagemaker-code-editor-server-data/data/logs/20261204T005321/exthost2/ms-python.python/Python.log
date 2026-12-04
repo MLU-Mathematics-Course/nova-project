@@ -1,0 +1,21 @@
+2026-12-04 00:57:20.082 [info] Telemetry is disabled
+2026-12-04 00:57:20.082 [info] Telemetry level is off
+2026-12-04 00:57:20.082 [info] Experiments are disabled, only manually opted experiments are active.
+2026-12-04 00:57:20.082 [warning] Dir "/home/sagemaker-user/.pixi/envs" is not watchable (directory does not exist)
+2026-12-04 00:57:20.618 [info] Starting Environment refresh
+2026-12-04 00:57:20.618 [info] Starting Environment refresh
+2026-12-04 00:57:20.717 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-12-04 00:57:20.731 [info] > hatch env show --json
+2026-12-04 00:57:20.731 [info] cwd: .
+2026-12-04 00:57:20.754 [info] > conda info --json
+2026-12-04 00:57:20.759 [info] Python interpreter path: /opt/conda/bin/python
+2026-12-04 00:57:22.580 [info] > /opt/conda/bin/python -I /opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/get_output_via_markers.py /opt/amazon/sagemaker/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.2.0/python_files/interpreterInfo.py
+2026-12-04 00:57:22.580 [info] Environments refresh paths discovered: 1964 milliseconds
+2026-12-04 00:57:22.581 [info] Environments refresh paths discovered: 1963 milliseconds
+2026-12-04 00:57:22.635 [info] Environments refresh finished (event): 2018 milliseconds
+2026-12-04 00:57:22.635 [info] Environments refresh finished (event): 2016 milliseconds
+2026-12-04 00:57:22.638 [info] Environment refresh took 2022 milliseconds
+2026-12-04 00:57:22.640 [info] Environment refresh took 2022 milliseconds
+2026-12-04 00:57:22.651 [info] > pyenv which python
+2026-12-04 00:57:22.651 [info] cwd: .
+2026-12-04 00:57:23.875 [info] Starting Jedi language server for sagemaker-user.

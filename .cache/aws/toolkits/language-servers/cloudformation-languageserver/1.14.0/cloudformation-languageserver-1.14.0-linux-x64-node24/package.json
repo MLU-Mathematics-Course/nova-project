@@ -1,0 +1,79 @@
+{
+  "name": "@aws/cloudformation-languageserver",
+  "version": "1.14.0",
+  "description": "AWS CloudFormation Language Server",
+  "publisher": "aws",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Amazon Web Services",
+    "url": "https://aws.amazon.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aws-cloudformation/cloudformation-languageserver"
+  },
+  "homepage": "https://github.com/aws-cloudformation/cloudformation-languageserver#readme",
+  "bugs": {
+    "url": "https://github.com/aws-cloudformation/cloudformation-languageserver/issues"
+  },
+  "main": "./cfn-lsp-server-standalone.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "Amazon Web Services (AWS)",
+    "Amazon",
+    "CloudFormation",
+    "Infrastructure as Code (IaC)",
+    "Language Server"
+  ],
+  "bin": {
+    "cloudformation-languageserver": "./cfn-lsp-server-standalone.js"
+  },
+  "files": [
+    "/*.js",
+    "/*.js.map",
+    "/*.wasm",
+    "/assets/",
+    "/vendor/",
+    "/NOTICE",
+    "/THIRD-PARTY-LICENSES.txt",
+    "/README.md"
+  ],
+  "scripts": {
+    "start": "node ./cfn-lsp-server-standalone.js --stdio"
+  },
+  "dependencies": {
+    "@aws/cloudformation-validate": "1.14.0",
+    "@opentelemetry/api": "1.9.1",
+    "@opentelemetry/exporter-metrics-otlp-http": "0.221.0",
+    "@opentelemetry/instrumentation-runtime-node": "0.34.0",
+    "@opentelemetry/resources": "2.10.0",
+    "@opentelemetry/sdk-metrics": "2.10.0",
+    "@tree-sitter-grammars/tree-sitter-yaml": "0.7.1",
+    "debug": "4.4.3",
+    "graceful-fs": "4.2.11",
+    "lmdb": "3.5.6",
+    "pino": "10.3.1",
+    "pino-pretty": "13.1.3",
+    "proper-lockfile": "4.1.2",
+    "pyodide": "0.28.2",
+    "tree-sitter": "0.22.4",
+    "tree-sitter-json": "0.24.8",
+    "vscode-languageserver-types": "3.17.5"
+  },
+  "overrides": {
+    "tree-sitter": "0.22.4"
+  },
+  "allowScripts": {
+    "@tree-sitter-grammars/tree-sitter-yaml@0.7.1": true,
+    "esbuild@0.28.2": true,
+    "fsevents@2.3.3": true,
+    "lmdb@3.5.6": true,
+    "msgpackr-extract@3.0.4": true,
+    "protobufjs@7.6.5": true,
+    "tree-sitter@0.22.4": true,
+    "tree-sitter-json@0.24.8": true,
+    "unrs-resolver@1.12.2": true
+  }
+}

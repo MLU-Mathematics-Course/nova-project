@@ -1,0 +1,200 @@
+[Info  - 12:55:56 AM] AWS CloudFormation launched from /home/sagemaker-user/.cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24
+{
+	Service: 'aws-cloudformation-languageserver-1.14.0',
+	Environment: 'production-prod',
+	Process: 'linux-x64',
+	Machine: 'Linux-linux-x64-x86_64-6.12.115-140.210.amzn2023.x86_64',
+	Runtime: 'node=22.22.1 v8=12.4.254.21-node.35 uv=1.51.0 modules=127',
+	ClientInfo: {
+		name: 'SageMaker Code Editor',
+		version: '1.119.1'
+	},
+	aws: {
+		clientInfo: {
+			extension: {
+				name: 'amazonwebservices.aws-toolkit-vscode',
+				version: '3.101.0'
+			},
+			clientId: '11111111-1111-1111-1111-111111111111'
+		},
+		commandSuffix: undefined,
+		telemetryEnabled: false,
+		logLevel: undefined,
+		cloudformation: undefined,
+		featureFlags: undefined,
+		schema: undefined
+	}
+} AWS CloudFormation initializing...
+Initializing storage at /home/sagemaker-user/.local/state/aws-cloudformation-languageserver
+[Info  - 12:55:57 AM] AWS CloudFormation is now listening...
+[12:55:57 AM] INFO: [TelemetryService] Telemetry disabled
+[12:55:57 AM] INFO: [FeatureFlagProvider] Feature flags:
+DynamicFeatureFlag(StaticFeatureFlag(feature=Constants, enabled=false))
+DynamicFeatureFlag(StaticFeatureFlag(feature=FileDb, enabled=true), LocalHostTargetedFeatureFlag(enabled=false, fleet=FleetTargetedFeatureFlag(feature=FileDb, percentage=20)))
+DynamicFeatureFlag(StaticFeatureFlag(feature=CfnValidate, enabled=true), LocalHostTargetedFeatureFlag(enabled=false, fleet=FleetTargetedFeatureFlag(feature=CfnValidate, percentage=10)))
+DynamicTargetedFeatureFlag(StaticFeatureFlag(feature=EnhancedDryRun, enabled=true), LocalHostTargetedFeatureFlag(enabled=true, fleet=FleetTargetedFeatureFlag(feature=EnhancedDryRun, percentage=100)), StaticFeatureFlag(feature=EnhancedDryRun, enabled=true), RegionAllowlistFeatureFlag(feature=EnhancedDryRun, regions=[us-east-1, us-east-2, us-west-1, us-west-2, ca-central-1, ca-west-1, sa-east-1, mx-central-1, eu-north-1, eu-west-1, eu-west-2, eu-west-3, eu-central-1, eu-central-2, eu-south-1, eu-south-2, ap-east-1, ap-east-2, ap-south-1, ap-south-2, ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-southeast-1, ap-southeast-2, ap-southeast-3, ap-southeast-4, ap-southeast-5, ap-southeast-7, me-south-1, me-central-1, af-south-1, il-central-1]))
+[12:55:57 AM] INFO: [AwsCredentials] AWS credentials encrypted
+[12:55:57 AM] INFO: [LMDB.Global] Initialized LMDB v7 with stores: ['public_schemas', 'sam_schemas', 'local_schemas'] and 0.0039 MB
+    path: "/home/sagemaker-user/.local/state/aws-cloudformation-languageserver/lmdb/v7"
+    maxDbs: 10
+    mapSize: 262144000
+    encoding: "msgpack"
+[12:55:57 AM] INFO: [RuleConfiguration] Rule pack configuration updated
+[12:55:57 AM] INFO: [CfnServer] Setting up LSP handlers...
+AWS CloudFormation initialized
+[12:55:57 AM] INFO: [GetPrivateSchemasTask] 0 private schemas retrieved
+[Info  - 12:55:57 AM] Registered for configuration changes
+[Info  - 12:55:57 AM] Registered for workspace changes
+[12:55:57 AM] INFO: [SettingsManager] Settings updated: {
+	profile: {profile: 'ecs:instance', region: 'us-east-2'}
+}
+[12:55:57 AM] INFO: [GetLocalSchemaTask] 0 local schemas loaded and saved
+[12:55:57 AM] INFO: [SettingsManager] Settings updated: {
+	diagnostics: {
+		cfnLint: {path: ''},
+		cfnGuard: {
+			enabledRulePacks: {'0': 'wa-Security-Pillar'},
+			rulesFile: ''
+		}
+	},
+	editor: {tabSize: 4}
+}
+[12:55:57 AM] INFO: [RuleConfiguration] Rule pack configuration updated
+[12:55:57 AM] INFO: [Remote] Fetching https://raw.githubusercontent.com/aws/serverless-application-model/refs/heads/develop/samtranslator/schema/schema.json
+[12:55:57 AM] INFO: [Remote] Fetching https://schema.cloudformation.us-east-1.amazonaws.com/CloudformationSchema.zip
+[12:55:57 AM] ERROR: [CfnService] CloudFormation API call failed
+    err: {
+      "type": "CloudFormationServiceException",
+      "message": "User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action",
+      "stack":
+          AccessDenied: User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action
+              at ProtocolLib.getErrorSchemaOrThrowBaseException (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/ProtocolLib.js:63:1)
+              at AwsQueryProtocol.handleError (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:95:46)
+              at AwsQueryProtocol.deserializeResponse (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:65:1)
+              at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/schema/middleware/schemaDeserializationMiddleware.js:8:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/legacy-root-exports/middleware-http-signing/httpSigningMiddleware.js:17:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/retry/middleware-retry/retryMiddleware.js:28:48)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/client/middleware-logger/loggerMiddleware.js:3:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:361:36)
+              at async CfnService.withClient (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:111:20)
+      "$fault": "client",
+      "$metadata": {
+        "httpStatusCode": 403,
+        "requestId": "e839239e-2aab-4e8e-8fe9-70200c933aee",
+        "attempts": 1,
+        "totalRetryDelay": 0
+      },
+      "name": "AccessDenied",
+      "Type": "Sender",
+      "Code": "AccessDenied",
+      "Error": {
+        "Type": "Sender",
+        "Code": "AccessDenied",
+        "Message": "User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action"
+      }
+    }
+[12:55:57 AM] ERROR: [CfnService] CloudFormation API call failed
+    err: {
+      "type": "CloudFormationServiceException",
+      "message": "User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action",
+      "stack":
+          AccessDenied: User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action
+              at ProtocolLib.getErrorSchemaOrThrowBaseException (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/ProtocolLib.js:63:1)
+              at AwsQueryProtocol.handleError (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:95:46)
+              at AwsQueryProtocol.deserializeResponse (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:65:1)
+              at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/schema/middleware/schemaDeserializationMiddleware.js:8:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/legacy-root-exports/middleware-http-signing/httpSigningMiddleware.js:17:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/retry/middleware-retry/retryMiddleware.js:28:48)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/client/middleware-logger/loggerMiddleware.js:3:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:361:36)
+              at async CfnService.withClient (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:111:20)
+      "$fault": "client",
+      "$metadata": {
+        "httpStatusCode": 403,
+        "requestId": "e839239e-2aab-4e8e-8fe9-70200c933aee",
+        "attempts": 1,
+        "totalRetryDelay": 0
+      },
+      "name": "AccessDenied",
+      "Type": "Sender",
+      "Code": "AccessDenied",
+      "Error": {
+        "Type": "Sender",
+        "Code": "AccessDenied",
+        "Message": "User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action"
+      }
+    }
+[12:55:57 AM] INFO: [GetPrivateSchemasTask] Skipping private schemas due to permissions issue
+[12:55:57 AM] INFO: [GetLocalSchemaTask] 0 local schemas loaded and saved
+[12:55:57 AM] ERROR: [CfnService] CloudFormation API call failed
+    err: {
+      "type": "CloudFormationServiceException",
+      "message": "User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action",
+      "stack":
+          AccessDenied: User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action
+              at ProtocolLib.getErrorSchemaOrThrowBaseException (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/ProtocolLib.js:63:1)
+              at AwsQueryProtocol.handleError (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:95:46)
+              at AwsQueryProtocol.deserializeResponse (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:65:1)
+              at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/schema/middleware/schemaDeserializationMiddleware.js:8:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/legacy-root-exports/middleware-http-signing/httpSigningMiddleware.js:17:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/retry/middleware-retry/retryMiddleware.js:28:48)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/client/middleware-logger/loggerMiddleware.js:3:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:361:36)
+              at async CfnService.withClient (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:111:20)
+      "$fault": "client",
+      "$metadata": {
+        "httpStatusCode": 403,
+        "requestId": "e3f7a81e-5021-41da-bbcc-a6dc6c5afb1d",
+        "attempts": 1,
+        "totalRetryDelay": 0
+      },
+      "name": "AccessDenied",
+      "Type": "Sender",
+      "Code": "AccessDenied",
+      "Error": {
+        "Type": "Sender",
+        "Code": "AccessDenied",
+        "Message": "User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action"
+      }
+    }
+[12:55:57 AM] ERROR: [CfnService] CloudFormation API call failed
+    err: {
+      "type": "CloudFormationServiceException",
+      "message": "User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action",
+      "stack":
+          AccessDenied: User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action
+              at ProtocolLib.getErrorSchemaOrThrowBaseException (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/ProtocolLib.js:63:1)
+              at AwsQueryProtocol.handleError (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:95:46)
+              at AwsQueryProtocol.deserializeResponse (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:65:1)
+              at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/schema/middleware/schemaDeserializationMiddleware.js:8:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/legacy-root-exports/middleware-http-signing/httpSigningMiddleware.js:17:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@smithy/core/dist-es/submodules/retry/middleware-retry/retryMiddleware.js:28:48)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/node_modules/@aws-sdk/core/dist-es/submodules/client/middleware-logger/loggerMiddleware.js:3:1)
+              at async <anonymous> (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:361:36)
+              at async CfnService.withClient (webpack://aws/cloudformation-languageserver/src/services/CfnService.ts:111:20)
+      "$fault": "client",
+      "$metadata": {
+        "httpStatusCode": 403,
+        "requestId": "e3f7a81e-5021-41da-bbcc-a6dc6c5afb1d",
+        "attempts": 1,
+        "totalRetryDelay": 0
+      },
+      "name": "AccessDenied",
+      "Type": "Sender",
+      "Code": "AccessDenied",
+      "Error": {
+        "Type": "Sender",
+        "Code": "AccessDenied",
+        "Message": "User: arn:aws:sts::275829499356:assumed-role/AmazonSageMaker-ExecutionRole-20261203T185253/SageMaker is not authorized to perform: cloudformation:ListTypes because no identity-based policy allows the cloudformation:ListTypes action"
+      }
+    }
+[12:55:57 AM] INFO: [GetPrivateSchemasTask] Skipping private schemas due to permissions issue
+[12:55:58 AM] INFO: [GetSamSchemaTask] 14 SAM schemas downloaded and saved
+[12:55:59 AM] INFO: [GetPublicSchemaTask] 1942 public schemas downloaded for us-east-1 and saved
+[12:56:00 AM] INFO: [Remote] Fetching https://schema.cloudformation.us-east-2.amazonaws.com/CloudformationSchema.zip
+[12:56:01 AM] INFO: [GetPublicSchemaTask] 1664 public schemas downloaded for us-east-2 and saved
+AWS CloudFormation shutting down...
