@@ -1,4 +1,4 @@
-cat > README.md << 'EOF'
+
 # Nova / Titan Experiment Harness
 
 Production-ready standalone CLI and Lambda experiment harness for Amazon Bedrock.  
