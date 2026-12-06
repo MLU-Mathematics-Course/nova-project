@@ -862,3 +862,30 @@
 2026-12-06 01:26:10.630 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
 2026-12-06 01:26:10.633 [info] Extension installed successfully: ms-python.python file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
 2026-12-06 01:26:10.640 [info] Marked extension as removed ms-python.python-2026.2.0
+2026-12-06 02:30:03.169 [info] [169.255.255.1][c404d5ef][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-12-06 02:30:04.333 [info] [169.255.255.1][103fa645][ManagementConnection] New connection established.
+2026-12-06 02:30:04.394 [info] [169.255.255.1][738f9e19][ExtensionHostConnection] <35810> Extension Host Process exited with code: 0, signal: null.
+2026-12-06 02:30:05.418 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:30:05.538 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:30:05.574 [warning] Overwriting /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-toolsai.jupyter-2024.5.0 with Workspace Extension /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-toolsai.jupyter-2024.5.0.
+2026-12-06 02:30:05.671 [info] [169.255.255.1][41626678][ExtensionHostConnection] New connection established.
+2026-12-06 02:30:05.682 [info] [169.255.255.1][41626678][ExtensionHostConnection] <44881> Launched Extension Host Process.
+2026-12-06 02:30:05.867 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:30:06.240 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:30:06.590 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:30:06.991 [info] [169.255.255.1][41626678][ExtensionHostConnection] <44881> {
+  "serviceUrl": "https://open-vsx.org/vscode/gallery",
+  "itemUrl": "https://open-vsx.org/vscode/item",
+  "resourceUrlTemplate": "https://open-vsx.org/vscode/unpkg/{publisher}/{name}/{version}/{path}",
+  "extensionUrlTemplate": "https://open-vsx.org/vscode/gallery/{publisher}/{name}/latest",
+  "controlUrl": "",
+  "recommendationsUrl": "",
+  "nlsBaseUrl": "",
+  "publisherUrl": ""
+}
+
+2026-12-06 02:30:07.107 [info] [169.255.255.1][41626678][ExtensionHostConnection] <44881> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-12-06 02:30:07.478 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:30:07.819 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:30:08.135 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.

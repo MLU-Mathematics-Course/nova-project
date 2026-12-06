@@ -86,3 +86,7 @@
 2026-12-06 01:25:57.140 [warning] Persistent process "26": Process had no disconnect runners but was an orphan
 2026-12-06 01:25:57.141 [info] Persistent process reconnection "26"
 2026-12-06 01:25:57.259 [info] Persistent process "26": Replaying 2663 chars and 1 size events
+2026-12-06 02:30:05.599 [info] Expanding terminal instance, old id -2cb913a9-34 -> new id undefined
+2026-12-06 02:30:09.955 [warning] Persistent process "34": Process had no disconnect runners but was an orphan
+2026-12-06 02:30:09.955 [info] Persistent process reconnection "34"
+2026-12-06 02:30:10.018 [info] Persistent process "34": Replaying 1644 chars and 1 size events

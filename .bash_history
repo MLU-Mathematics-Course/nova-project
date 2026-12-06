@@ -1,87 +1,3 @@
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/pump/test-node.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/pyodide/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/pyodide/pyodide-lock.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/pyodide/pyodide.asm.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/pyodide/pyodide.asm.wasm
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/pyodide/pyodide.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/pyodide/pyodide.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/pyodide/pyodide.mjs
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/pyodide/python_stdlib.zip
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/quick-format-unescaped/benchmark.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/quick-format-unescaped/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/quick-format-unescaped/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/real-require/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/real-require/src/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/require-in-the-middle/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/require-in-the-middle/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/retry/example/dns.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/retry/example/stop.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/retry/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/retry/lib/retry.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/retry/lib/retry_operation.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/retry/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/safe-stable-stringify/esm/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/safe-stable-stringify/esm/wrapper.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/safe-stable-stringify/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/safe-stable-stringify/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/secure-json-parse/eslint.config.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/secure-json-parse/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/secure-json-parse/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/cjs/browser.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/cjs/browser.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/cjs/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/cjs/index.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/cjs/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/cjs/signals.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/cjs/signals.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/mjs/browser.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/mjs/browser.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/mjs/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/mjs/index.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/mjs/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/mjs/signals.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/dist/mjs/signals.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/signal-exit/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/sonic-boom/bench.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/sonic-boom/check.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/sonic-boom/example.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/sonic-boom/fixtures/firehose.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/sonic-boom/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/sonic-boom/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/split2/bench.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/split2/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/split2/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/split2/test.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/thread-stream/bench.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/thread-stream/eslint.config.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/thread-stream/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/thread-stream/lib/indexes.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/thread-stream/lib/wait.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/thread-stream/lib/worker.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/thread-stream/node_modules/real-require/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/thread-stream/node_modules/real-require/src/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/thread-stream/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/binding.gyp
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/bindings/node/binding_test.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/bindings/node/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/grammar.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/prebuilds/darwin-arm64/tree-sitter-json.node
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/prebuilds/darwin-x64/tree-sitter-json.node
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/prebuilds/linux-arm64/tree-sitter-json.node
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/prebuilds/linux-x64/tree-sitter-json.node
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/prebuilds/win32-arm64/tree-sitter-json.node
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/prebuilds/win32-x64/tree-sitter-json.node
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter-json/tree-sitter-json.wasm
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter/binding.gyp
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter/prebuilds/darwin-arm64/tree-sitter.node
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter/prebuilds/darwin-x64/tree-sitter.node
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter/prebuilds/linux-arm64/tree-sitter.node
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter/prebuilds/linux-x64/tree-sitter.node
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter/prebuilds/win32-arm64/tree-sitter.node
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/tree-sitter/prebuilds/win32-x64/tree-sitter.node
  create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/vscode-languageserver-types/lib/esm/main.js
  create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/vscode-languageserver-types/lib/esm/package.json
  create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/vscode-languageserver-types/lib/umd/main.js
@@ -498,3 +414,87 @@ tmux capture-pane -p > terminal_output.txt
 bash: tmux: command not found
 sagemaker-user@default:~$ 
 clear
+# List all files
+ls -lhR
+# Find code files
+find . -type f -name "*.py" -o -name "*.ipynb" -o -name "*.js" -o -name "*.json"
+# Find data files
+find . -type f -name "*.csv" -o -name "*.parquet" -o -name "*.json" -o -name "*.txt"
+# Find model files
+find . -type f -name "*.pkl" -o -name "*.h5" -o -name "*.onnx" -o -name "*.bin"
+# Replace ./notebooks with the actual folder name containing your code
+aws s3 sync ./notebooks s3://mlu-first-project/code/
+# Replace ./data with your data folder
+aws s3 sync ./data s3://mlu-first-project/data/
+clear
+# Upload a specific folder
+aws s3 sync ./code s3://mlu-first-project/code/
+aws s3 sync ./data s3://mlu-first-project/data/
+# Upload individual files
+aws s3 cp ./script.py s3://mlu-first-project/code/
+aws s3 cp ./dataset.csv s3://mlu-first-project/data/
+# List all files recursively with sizes
+ls -lhR
+# Find Python scripts
+find . -type f -name "*.py"
+# Find data files
+find . -type f \( -name "*.csv" -o -name "*.json" -o -name "*.txt" -o -name "*.parquet" \)
+# Find any other code files
+find . -type f \( -name "*.js" -o -name "*.sh" -o -name "*.ipynb" -o -name "*.R" \)
+# Find model files
+find . -type f \( -name "*.pkl" -o -name "*.h5" -o -name "*.onnx" -o -name "*.bin" -o -name "*.pt" -o -name "*.pth" \)
+# Check for notebooks or code in common directories
+ls -lh ~/code/
+ls -lh ~/data/
+ls -lh ~/projects/
+ls -lh ~/work/
+ls -lh ~/notebooks/
+# Check SageMaker-specific directories
+ls -lh /opt/ml/
+ls -lh /home/sagemaker-user/
+# Search for meaningful files (excluding cache and extensions)
+find ~ -type f \( -name "*.py" -o -name "*.ipynb" -o -name "*.csv" -o -name "*.json" -o -name "*.txt" -o -name "*.pkl" -o -name "*.pt" -o -name "*.sh" \)   -not -path "*/.cache/*"   -not -path "*/extensions/*"   -not -path "*/.venv/*"   -not -path "*/__pycache__/*"   -not -path "*/node_modules/*"   2>/dev/null | head -50
+find ~ -type f \( -name "*.py" -o -name "*.ipynb" -o -name "*.csv" -o -name "*.json" -o -name "*.txt" -o -name "*.pkl" -o -name "*.pt" -o -name "*.sh" \) -not -path "*/.cache/*" -not -path "*/extensions/*" -not -path "*/.venv/*" -not -path "*/__pycache__/*" -not -path "*/node_modules/*" 2>/dev/null | head -50
+# Run the find command and save output to a file
+find ~ -type f \( -name "*.py" -o -name "*.ipynb" -o -name "*.csv" -o -name "*.json" -o -name "*.txt" -o -name "*.pkl" -o -name "*.pt" -o -name "*.sh" \) -not -path "*/.cache/*" -not -path "*/extensions/*" -not -path "*/.venv/*" -not -path "*/__pycache__/*" -not -path "*/node_modules/*" 2>/dev/null | head -50 > ~/file_list.txt
+# Open the file in the editor
+code ~/file_list.txt
+# Upload your Python script
+aws s3 cp ~/titan_experiment1.py s3://mlu-first-project/code/
+# Upload your data files
+aws s3 cp ~/nova_results.csv s3://mlu-first-project/data/
+aws s3 cp ~/nova_results.json s3://mlu-first-project/data/
+# Upload your README
+aws s3 cp ~/README.md s3://mlu-first-project/
+# Upload your Python script
+aws s3 cp ~/titan_experiment1.py s3://mlu-first-project/code/
+# Upload your data files
+aws s3 cp ~/nova_results.csv s3://mlu-first-project/data/
+aws s3 cp ~/nova_results.json s3://mlu-first-project/data/
+# Upload your README
+aws s3 cp ~/README.md s3://mlu-first-project/
+# Create a policy file
+cat > /tmp/s3-policy.json << 'EOF'
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": "s3:PutObject",
+            "Resource": "arn:aws:s3:::mlu-first-project/*"
+        }
+    ]
+}
+EOF
+
+# Attach policy to the role (replace ROLE_ARN with your actual role ARN)
+aws iam put-role-policy     --role-name AmazonSageMaker-ExecutionRole-20261203T185253     --policy-name SageMakerS3Access     --policy-document file:///tmp/s3-policy.json
+git status
+git add .
+git commit -m "push last dance"
+git push
+clear
+# If you’re in the nova-project directory:
+find . -name "*.txt" -o -name "*.rtf" -o -name "*.py" -o -name "*.json" -o -name "*.csv" 2>/dev/null
+# Or more broadly:
+find ~ -maxdepth 4 -name "titan_experiments*" -o -name "Titan*" -o -name "nova_results*" 2>/dev/null
