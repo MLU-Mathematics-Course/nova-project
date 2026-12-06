@@ -134,6 +134,7 @@ Resources:
                   - !Sub "arn:${AWS::Partition}:bedrock:${BedrockRegion}::foundation-model/amazon.nova-lite-v1:0"
                   - !Sub "arn:${AWS::Partition}:bedrock:${BedrockRegion}::foundation-model/amazon.titan-text-lite-v1"
                   - !Sub "arn:${AWS::Partition}:bedrock:${BedrockRegion}::foundation-model/amazon.titan-text-express-v1"
+                  - !Sub "arn:${AWS::Partition}:bedrock:${BedrockRegion}:${AWS::AccountId}:inference-profile/us.amazon.nova-micro-v1:0"
               - Sid: ReadHarnessConfigSecret
                 Effect: Allow
                 Action: secretsmanager:GetSecretValue

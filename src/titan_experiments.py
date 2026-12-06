@@ -57,11 +57,15 @@ except ImportError:  # pragma: no cover - exercised only when the SDK is absent
 REGION = os.environ.get("HARNESS_REGION", "us-west-2")
 
 MODELS = {
-    "micro":         "amazon.nova-micro-v1:0",
+    "micro":         "us.amazon.nova-micro-v1:0",   # cross-region inference profile (required in us-west-2)
     "lite":          "amazon.nova-lite-v1:0",
     "titan_lite":    "amazon.titan-text-lite-v1",
     "titan_express": "amazon.titan-text-express-v1",
 }
+
+# Models known to be end-of-life on Bedrock (as of late 2025/2026).
+# invoke() logs one quiet warning and skips them instead of calling the API.
+KNOWN_EOL_MODELS: set[str] = {"titan_lite", "titan_express"}
 
 # Models that must use the legacy invoke_model API instead of Converse.
 # Empty by default: Titan Text G1 supports Converse. A model listed here is
@@ -304,11 +308,7 @@ def configure_logging(debug: bool = False) -> None:
 # X-RAY TRACING (no-op when the SDK is missing or disabled)
 # ─────────────────────────────────────────────────────────────────────────────
 
-_XRAY_ENABLED = (
-    _HAS_XRAY
-    and os.environ.get("AWS_XRAY_SDK_ENABLED", "true").lower() != "false"
-    and bool(os.environ.get("AWS_LAMBDA_FUNCTION_NAME") or os.environ.get("AWS_XRAY_DAEMON_ADDRESS"))
-)
+_XRAY_ENABLED = _HAS_XRAY and os.environ.get("AWS_XRAY_SDK_ENABLED", "true").lower() != "false"
 if _XRAY_ENABLED:
     xray_recorder.configure(context_missing="LOG_ERROR")
     _xray_patch(("botocore",))  # every boto3 call becomes a subsegment
@@ -470,6 +470,15 @@ def invoke(
     legacy invoke_model for models that require it. Returns the record, or
     None if the call failed (the failure is logged)."""
     model_id = MODELS[model_key]
+
+    # Quiet skip for known end-of-life models (avoids noisy ResourceNotFoundException logs).
+    if model_key in KNOWN_EOL_MODELS:
+        logger.warning("model_end_of_life_skipped", extra={
+            "model_key": model_key, "model_id": model_id,
+            "experiment": experiment, "label": label,
+            "reason": "This model version has reached the end of its life on Amazon Bedrock.",
+        })
+        return None
 
     inference_config: dict[str, Any] = {
         "temperature": float(min(max(temperature, 0.1), 1.0)),

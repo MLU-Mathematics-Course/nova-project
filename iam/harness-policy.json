@@ -9,7 +9,8 @@
         "arn:aws:bedrock:us-west-2::foundation-model/amazon.nova-micro-v1:0",
         "arn:aws:bedrock:us-west-2::foundation-model/amazon.nova-lite-v1:0",
         "arn:aws:bedrock:us-west-2::foundation-model/amazon.titan-text-lite-v1",
-        "arn:aws:bedrock:us-west-2::foundation-model/amazon.titan-text-express-v1"
+        "arn:aws:bedrock:us-west-2::foundation-model/amazon.titan-text-express-v1",
+        "arn:aws:bedrock:us-west-2:<ACCOUNT_ID>:inference-profile/us.amazon.nova-micro-v1:0"
       ]
     },
     {

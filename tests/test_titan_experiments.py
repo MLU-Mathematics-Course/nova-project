@@ -73,7 +73,7 @@ class ConfigTests(BaseCase):
     def test_titan_models_present_with_exact_ids(self):
         self.assertEqual(te.MODELS["titan_lite"], "amazon.titan-text-lite-v1")
         self.assertEqual(te.MODELS["titan_express"], "amazon.titan-text-express-v1")
-        self.assertEqual(te.MODELS["micro"], "amazon.nova-micro-v1:0")
+        self.assertEqual(te.MODELS["micro"], "us.amazon.nova-micro-v1:0")
         self.assertEqual(te.MODELS["lite"], "amazon.nova-lite-v1:0")
 
     def test_every_model_has_pricing(self):
