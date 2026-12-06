@@ -108,6 +108,10 @@ class JsonFormatterTests(BaseCase):
         self.assertEqual(data["request_id"], "req-123")
         self.assertIn("timestamp", data)
 
+    def test_default_request_id_placeholder(self):
+        data = json.loads(te.JsonFormatter().format(self._record()))
+        self.assertEqual(data["request_id"], "-")
+
     def test_includes_model_latency_and_token_extras(self):
         data = json.loads(te.JsonFormatter().format(self._record(
             model_id="amazon.nova-lite-v1:0", latency_ms=1234,
@@ -117,10 +121,6 @@ class JsonFormatterTests(BaseCase):
         self.assertEqual(data["input_tokens"], 11)
         self.assertEqual(data["output_tokens"], 22)
         self.assertEqual(data["bedrock_request_id"], "abc")
-
-    def test_default_request_id_placeholder(self):
-        data = json.loads(te.JsonFormatter().format(self._record()))
-        self.assertEqual(data["request_id"], "-")
 
     def test_non_serializable_extra_does_not_raise(self):
         data = json.loads(te.JsonFormatter().format(self._record(obj=object(), s={1, 2})))
@@ -185,26 +185,26 @@ class ConfigureLoggingTests(BaseCase):
 
 class ComparisonTests(BaseCase):
     def test_rows_contain_required_fields_and_flatten_preview(self):
-        rows = te.build_comparison_rows([rec("titan_lite", text="a\nb" * 100)], preview_chars=10)
+        rows = te.build_comparison_rows([rec("lite", text="a\nb" * 100)], preview_chars=10)
         self.assertEqual(list(rows[0]), te.COMPARISON_COLUMNS)
-        self.assertEqual(rows[0]["model"], "titan_lite")
+        self.assertEqual(rows[0]["model"], "lite")
         self.assertEqual(rows[0]["prompt"], "prompt_0")
         self.assertNotIn("\n", rows[0]["output_preview"])
         self.assertLessEqual(len(rows[0]["output_preview"]), 10)
 
     def test_rows_sorted_by_prompt_then_model_order(self):
         records = [
-            rec("titan_express", "prompt_1"), rec("micro", "prompt_1"),
-            rec("titan_lite", "prompt_0"), rec("lite", "prompt_0"), rec("micro", "prompt_0"),
+            rec("lite", "prompt_1"), rec("micro", "prompt_1"),
+            rec("lite", "prompt_0"), rec("lite", "prompt_0"), rec("micro", "prompt_0"),
         ]
         got = [(r["prompt"], r["model"]) for r in te.build_comparison_rows(records)]
         self.assertEqual(got, [
-            ("prompt_0", "micro"), ("prompt_0", "lite"), ("prompt_0", "titan_lite"),
-            ("prompt_1", "micro"), ("prompt_1", "titan_express"),
+            ("prompt_0", "micro"), ("prompt_0", "lite"), ("prompt_0", "lite"),
+            ("prompt_1", "micro"), ("prompt_1", "lite"),
         ])
 
     def test_prompt_label_with_underscore_model_key(self):
-        self.assertEqual(te._prompt_label(rec("titan_express", "prompt_3")), "prompt_3")
+        self.assertEqual(te._prompt_label(rec("lite", "prompt_3")), "prompt_3")
 
     def test_empty_records(self):
         self.assertEqual(te.build_comparison_rows([]), [])
@@ -214,7 +214,7 @@ class ComparisonTests(BaseCase):
         records = [
             rec("micro", latency=100, in_tok=10, out_tok=20, cost=0.1),
             rec("micro", "prompt_1", latency=300, in_tok=20, out_tok=40, cost=0.2, reason="max_tokens"),
-            rec("titan_lite", latency=50, cost=0.5),
+            rec("lite", latency=50, cost=0.5),
         ]
         by_model = {s["model_key"]: s for s in te.summarize_models(records)}
         micro = by_model["micro"]
@@ -224,13 +224,13 @@ class ComparisonTests(BaseCase):
         self.assertEqual(micro["avg_output_tokens"], 30.0)
         self.assertAlmostEqual(micro["total_cost_usd"], 0.3)
         self.assertEqual(micro["truncated_calls"], 1)
-        self.assertEqual(by_model["titan_lite"]["model_id"], "amazon.titan-text-lite-v1")
-        self.assertNotIn("lite", by_model)
+        self.assertEqual(by_model["lite"]["model_id"], "amazon.nova-lite-v1:0")
+        self.assertNotIn("titan_lite", by_model)
 
     def test_find_missing_results(self):
         records = [rec("micro", "prompt_0"), rec("micro", "prompt_1")]
-        missing = te.find_missing_results(records, ("micro", "titan_lite"), 2)
-        self.assertEqual(missing, ["titan_lite_prompt_0", "titan_lite_prompt_1"])
+        missing = te.find_missing_results(records, ("micro", "lite"), 2)
+        self.assertEqual(missing, ["lite_prompt_0", "lite_prompt_1"])
         self.assertEqual(te.find_missing_results(records, ("micro",), 2), [])
 
     def test_model_comparison_runs_all_four_models_per_prompt(self):
@@ -292,7 +292,8 @@ class InvokeTests(BaseCase):
 
     def test_converse_success_builds_record_and_logs(self):
         self.bedrock.converse.return_value = converse_response("hi", 1000, 1000)
-        with self.assertLogs("titan_experiments", level="INFO") as cm:
+        with mock.patch.object(te, "KNOWN_EOL_MODELS", set()), \
+                self.assertLogs("titan_experiments", level="INFO") as cm:
             r = te.invoke("titan_express", "p", temperature=0.5, experiment="e", label="l")
         self.assertEqual(r["output_text"], "hi")
         self.assertEqual(r["api"], "converse")
@@ -342,7 +343,8 @@ class InvokeTests(BaseCase):
 
     def test_access_denied_not_retried(self):
         self.bedrock.converse.side_effect = client_error("AccessDeniedException")
-        with self.assertLogs("titan_experiments", level="ERROR") as cm:
+        with mock.patch.object(te, "KNOWN_EOL_MODELS", set()), \
+                self.assertLogs("titan_experiments", level="ERROR") as cm:
             self.assertIsNone(te.invoke("titan_lite", "p"))
         self.assertEqual(self.bedrock.converse.call_count, 1)
         evt = cm.records[0]
@@ -376,7 +378,8 @@ class InvokeTests(BaseCase):
         }).encode())
         self.bedrock.invoke_model.return_value = {
             "body": body, "ResponseMetadata": {"RequestId": "legacy-req"}}
-        with self.assertLogs("titan_experiments", level="WARNING") as cm:
+        with mock.patch.object(te, "KNOWN_EOL_MODELS", set()), \
+                self.assertLogs("titan_experiments", level="WARNING") as cm:
             r = te.invoke("titan_lite", "p", max_tokens=50, temperature=0.4, top_p=0.8)
         self.assertEqual(r["api"], "invoke_model")
         self.assertEqual(r["output_text"], "legacy out")
@@ -391,7 +394,8 @@ class InvokeTests(BaseCase):
 
     def test_unrelated_validation_error_does_not_fall_back(self):
         self.bedrock.converse.side_effect = client_error("ValidationException", "temperature too high")
-        with self.assertLogs("titan_experiments", level="ERROR"):
+        with mock.patch.object(te, "KNOWN_EOL_MODELS", set()), \
+                self.assertLogs("titan_experiments", level="ERROR"):
             self.assertIsNone(te.invoke("titan_lite", "p"))
         self.bedrock.invoke_model.assert_not_called()
 
@@ -401,7 +405,8 @@ class InvokeTests(BaseCase):
             "results": [{"tokenCount": 2, "outputText": "x", "completionReason": "FINISH"}],
         }).encode())
         self.bedrock.invoke_model.return_value = {"body": body}
-        with mock.patch.object(te, "LEGACY_INVOKE_MODELS", {"titan_express"}):
+        with mock.patch.object(te, "KNOWN_EOL_MODELS", set()), \
+                mock.patch.object(te, "LEGACY_INVOKE_MODELS", {"titan_express"}):
             r = te.invoke("titan_express", "p")
         self.bedrock.converse.assert_not_called()
         self.assertEqual(r["completion_reason"], "end_turn")  # FINISH normalized
