@@ -1,9 +1,0 @@
-{
-   "extensions.openNotebookData": {
-      "notebookKey": null,
-      "clusterId": null,
-      "region": null
-   },
-   "workbench.colorTheme": "Dark 2026",
-   "aws.cloudformation.telemetry.enabled": true
-}

@@ -1,1 +1,0 @@
-{"content":{"settings":"{\n    \"python.testing.unittestArgs\": [\n        \"-v\",\n        \"-s\",\n        \"./sagemaker-code-editor-server-data\",\n        \"-p\",\n        \"*test.py\"\n    ],\n    \"python.testing.pytestEnabled\": false,\n    \"python.testing.unittestEnabled\": true\n}","tasks":"{}","launch":"{}","mcp":"{}"}}
