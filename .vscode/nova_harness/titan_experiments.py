@@ -56,12 +56,32 @@ except ImportError:  # pragma: no cover - exercised only when the SDK is absent
 # Region is parameterized: --region flag > HARNESS_REGION env var > us-west-2.
 REGION = os.environ.get("HARNESS_REGION", "us-west-2")
 
+# MODELS = {
+#     "micro":         "amazon.nova-micro-v1:0",
+#     "lite":          "amazon.nova-lite-v1:0",
+#     "titan_lite":    "amazon.titan-text-lite-v1",
+#     "titan_express": "amazon.titan-text-express-v1",
+# }
+
+
+
+
+# MODELS = {
+#     "micro":         "us.amazon.nova-micro-v1:0",   # cross-region inference profile (works in us-west-2)
+#     "lite":          "amazon.nova-lite-v1:0",
+#     "titan_lite":    "amazon.titan-text-lite-v1",    # will still fail – model is EOL
+#     "titan_express": "amazon.titan-text-express-v1", # will still fail – model is EOL
+# }
+
+
 MODELS = {
-    "micro":         "amazon.nova-micro-v1:0",
+    "micro":         "us.amazon.nova-micro-v1:0",   # inference profile – works in us-west-2
     "lite":          "amazon.nova-lite-v1:0",
-    "titan_lite":    "amazon.titan-text-lite-v1",
-    "titan_express": "amazon.titan-text-express-v1",
+    "titan_lite":    "amazon.titan-text-lite-v1",    # EOL – will keep failing
+    "titan_express": "amazon.titan-text-express-v1", # EOL – will keep failing
 }
+
+
 
 # Models that must use the legacy invoke_model API instead of Converse.
 # Empty by default: Titan Text G1 supports Converse. A model listed here is
