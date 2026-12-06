@@ -889,3 +889,149 @@
 2026-12-06 02:30:07.478 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
 2026-12-06 02:30:07.819 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
 2026-12-06 02:30:08.135 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:37:48.974 [info] [169.255.255.1][103fa645][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-12-06 02:37:49.173 [info] [169.255.255.1][41626678][ExtensionHostConnection] <44881> Extension Host Process exited with code: 0, signal: null.
+2026-12-06 02:38:35.506 [info] [169.255.255.1][c72c1a3c][ManagementConnection] New connection established.
+2026-12-06 02:38:36.088 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:36.260 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:36.346 [info] [169.255.255.1][38665866][ExtensionHostConnection] New connection established.
+2026-12-06 02:38:36.354 [info] [169.255.255.1][38665866][ExtensionHostConnection] <47081> Launched Extension Host Process.
+2026-12-06 02:38:36.734 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:36.916 [info] [169.255.255.1][38665866][ExtensionHostConnection] <47081> {
+  "serviceUrl": "https://open-vsx.org/vscode/gallery",
+  "itemUrl": "https://open-vsx.org/vscode/item",
+  "resourceUrlTemplate": "https://open-vsx.org/vscode/unpkg/{publisher}/{name}/{version}/{path}",
+  "extensionUrlTemplate": "https://open-vsx.org/vscode/gallery/{publisher}/{name}/latest",
+  "controlUrl": "",
+  "recommendationsUrl": "",
+  "nlsBaseUrl": "",
+  "publisherUrl": ""
+}
+
+2026-12-06 02:38:36.938 [info] [169.255.255.1][38665866][ExtensionHostConnection] <47081> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-12-06 02:38:37.072 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:38.989 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:39.114 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:39.180 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:39.674 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:40.782 [info] Getting Manifest... ms-toolsai.jupyter
+2026-12-06 02:38:41.143 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:41.219 [info] Installing extension: ms-toolsai.jupyter {"productVersion":{"version":"1.119.1","date":"2026-10-07T03:01:31Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"isBuiltin":false,"profileLocation":{"$mid":1,"fsPath":"/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","external":"file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","path":"/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","scheme":"file"}}
+2026-12-06 02:38:41.256 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:41.296 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:41.329 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:41.376 [info] Removed the extension from removed list: ms-toolsai.jupyter
+2026-12-06 02:38:41.399 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:41.403 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:42.291 [info] Extracted extension to file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-toolsai.jupyter-2025.9.1-universal: ms-toolsai.jupyter
+2026-12-06 02:38:42.312 [info] Renamed to /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-toolsai.jupyter-2025.9.1-universal
+2026-12-06 02:38:42.374 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:38:42.377 [info] Extension installed successfully: ms-toolsai.jupyter file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:38:42.383 [info] Marked extension as removed ms-toolsai.jupyter-2024.5.0
+2026-12-06 02:41:01.446 [info] [169.255.255.1][8ca322c2][ManagementConnection] New connection established.
+2026-12-06 02:41:02.980 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:41:03.120 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:41:03.140 [info] [169.255.255.1][288e6bc3][ExtensionHostConnection] New connection established.
+2026-12-06 02:41:03.157 [info] [169.255.255.1][288e6bc3][ExtensionHostConnection] <47566> Launched Extension Host Process.
+2026-12-06 02:41:03.229 [warning] Overwriting /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-toolsai.jupyter-2025.9.1-universal with Workspace Extension /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-toolsai.jupyter-2024.5.0.
+2026-12-06 02:41:04.170 [info] [169.255.255.1][288e6bc3][ExtensionHostConnection] <47566> {
+  "serviceUrl": "https://open-vsx.org/vscode/gallery",
+  "itemUrl": "https://open-vsx.org/vscode/item",
+  "resourceUrlTemplate": "https://open-vsx.org/vscode/unpkg/{publisher}/{name}/{version}/{path}",
+  "extensionUrlTemplate": "https://open-vsx.org/vscode/gallery/{publisher}/{name}/latest",
+  "controlUrl": "",
+  "recommendationsUrl": "",
+  "nlsBaseUrl": "",
+  "publisherUrl": ""
+}
+
+2026-12-06 02:41:04.206 [info] [169.255.255.1][288e6bc3][ExtensionHostConnection] <47566> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-12-06 02:41:04.318 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:41:04.487 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:41:05.195 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:41:06.750 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:41:06.900 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:41:25.311 [info] [169.255.255.1][c72c1a3c][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-12-06 02:41:25.677 [info] [169.255.255.1][38665866][ExtensionHostConnection] <47081> Extension Host Process exited with code: 0, signal: null.
+2026-12-06 02:46:33.053 [info] Extensions removed from another source ms-python.debugpy file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:33.053 [info] Extensions removed from another source ms-toolsai.jupyter-keymap file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:33.053 [info] Extensions removed from another source ms-toolsai.jupyter-renderers file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:33.053 [info] Extensions removed from another source ms-toolsai.vscode-jupyter-cell-tags file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:33.054 [info] Extensions removed from another source ms-toolsai.vscode-jupyter-slideshow file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:33.054 [info] Extensions removed from another source ms-python.vscode-python-envs file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:33.054 [info] Extensions removed from another source amazonwebservices.aws-toolkit-vscode file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:33.054 [info] Extensions removed from another source ms-python.python file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:33.054 [info] Extensions removed from another source ms-toolsai.jupyter file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:33.087 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2026-12-06 02:46:37.737 [info] [169.255.255.1][8ca322c2][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-12-06 02:46:37.964 [info] [169.255.255.1][288e6bc3][ExtensionHostConnection] <47566> Extension Host Process exited with code: 0, signal: null.
+2026-12-06 02:46:38.313 [info] [169.255.255.1][c9676be0][ManagementConnection] New connection established.
+2026-12-06 02:46:38.788 [info] Started initializing default profile extensions in extensions installation folder. file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions
+2026-12-06 02:46:38.863 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:38.890 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions
+2026-12-06 02:46:38.905 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:39.013 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:39.092 [warning] Overwriting /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-toolsai.jupyter-2024.5.0 with Workspace Extension /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-toolsai.jupyter-2024.5.0.
+2026-12-06 02:46:39.184 [info] [169.255.255.1][cc2622a8][ExtensionHostConnection] New connection established.
+2026-12-06 02:46:39.192 [info] [169.255.255.1][cc2622a8][ExtensionHostConnection] <49604> Launched Extension Host Process.
+2026-12-06 02:46:39.692 [info] [169.255.255.1][cc2622a8][ExtensionHostConnection] <49604> {
+  "serviceUrl": "https://open-vsx.org/vscode/gallery",
+  "itemUrl": "https://open-vsx.org/vscode/item",
+  "resourceUrlTemplate": "https://open-vsx.org/vscode/unpkg/{publisher}/{name}/{version}/{path}",
+  "extensionUrlTemplate": "https://open-vsx.org/vscode/gallery/{publisher}/{name}/latest",
+  "controlUrl": "",
+  "recommendationsUrl": "",
+  "nlsBaseUrl": "",
+  "publisherUrl": ""
+}
+
+2026-12-06 02:46:39.725 [info] [169.255.255.1][cc2622a8][ExtensionHostConnection] <49604> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-12-06 02:46:40.094 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:40.471 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:40.911 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:42.471 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:42.557 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:43.375 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:43.480 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:43.919 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:44.222 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:44.316 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:44.414 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:44.507 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:44.596 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:45.671 [info] Getting Manifest... amazonwebservices.aws-toolkit-vscode
+2026-12-06 02:46:45.671 [info] Getting Manifest... ms-python.python
+2026-12-06 02:46:45.671 [info] Getting Manifest... ms-python.vscode-python-envs
+2026-12-06 02:46:45.954 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:46.027 [info] Installing extension: ms-python.vscode-python-envs {"productVersion":{"version":"1.119.1","date":"2026-10-07T03:01:31Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"isBuiltin":false,"profileLocation":{"$mid":1,"fsPath":"/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","external":"file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","path":"/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","scheme":"file"}}
+2026-12-06 02:46:46.033 [info] Installing extension: ms-python.python {"productVersion":{"version":"1.119.1","date":"2026-10-07T03:01:31Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"isBuiltin":false,"profileLocation":{"$mid":1,"fsPath":"/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","external":"file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","path":"/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","scheme":"file"}}
+2026-12-06 02:46:46.042 [info] Installing extension: amazonwebservices.aws-toolkit-vscode {"productVersion":{"version":"1.119.1","date":"2026-10-07T03:01:31Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"isBuiltin":false,"profileLocation":{"$mid":1,"fsPath":"/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","external":"file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","path":"/home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json","scheme":"file"}}
+2026-12-06 02:46:46.088 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:46.212 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:46.296 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:46.408 [info] Removed the extension from removed list: ms-python.vscode-python-envs
+2026-12-06 02:46:46.426 [info] Removed the extension from removed list: ms-python.python
+2026-12-06 02:46:46.430 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:46.460 [info] Removed the extension from removed list: amazonwebservices.aws-toolkit-vscode
+2026-12-06 02:46:46.467 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:46.504 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:48.525 [info] Extracted extension to file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.vscode-python-envs-1.46.0-linux-x64: ms-python.vscode-python-envs
+2026-12-06 02:46:48.616 [info] Renamed to /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.vscode-python-envs-1.46.0-linux-x64
+2026-12-06 02:46:48.688 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:48.718 [info] Extension installed successfully: ms-python.vscode-python-envs file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:48.725 [info] Marked extension as removed ms-python.vscode-python-envs-1.44.0-universal
+2026-12-06 02:46:54.263 [info] Extracted extension to file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/amazonwebservices.aws-toolkit-vscode-4.20.0-universal: amazonwebservices.aws-toolkit-vscode
+2026-12-06 02:46:54.325 [info] Renamed to /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/amazonwebservices.aws-toolkit-vscode-4.20.0-universal
+2026-12-06 02:46:54.347 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:54.402 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:54.418 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:54.421 [info] Extension installed successfully: amazonwebservices.aws-toolkit-vscode file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:54.436 [info] Marked extension as removed amazonwebservices.aws-toolkit-vscode-3.101.0
+2026-12-06 02:46:55.424 [info] Extracted extension to file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.10.0-linux-x64: ms-python.python
+2026-12-06 02:46:55.733 [info] Renamed to /home/sagemaker-user/sagemaker-code-editor-server-data/extensions/ms-python.python-2026.10.0-linux-x64
+2026-12-06 02:46:55.787 [warning] [aws-toolkit-vscode]: Couldn't find message for key AWS.command.apig.copyUrl.
+2026-12-06 02:46:55.802 [info] Extension installed successfully: ms-python.python file:///home/sagemaker-user/sagemaker-code-editor-server-data/extensions/extensions.json
+2026-12-06 02:46:55.815 [info] Marked extension as removed ms-python.python-2026.2.0
