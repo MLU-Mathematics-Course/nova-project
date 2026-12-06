@@ -1,143 +1,3 @@
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/vscode-languageserver-types/lib/esm/main.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/vscode-languageserver-types/lib/esm/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/vscode-languageserver-types/lib/umd/main.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/vscode-languageserver-types/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/weak-lru-cache/LRFUExpirer.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/weak-lru-cache/dist/index.cjs
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/weak-lru-cache/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/weak-lru-cache/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/weak-lru-cache/rollup.config.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/weak-lru-cache/tests/benchmark.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/weak-lru-cache/tests/test.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/wrappy/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/wrappy/wrappy.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/browser.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/buffer-util.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/constants.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/event-target.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/extension.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/limiter.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/permessage-deflate.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/receiver.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/sender.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/stream.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/subprotocol.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/validation.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/websocket-server.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/lib/websocket.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules/ws/wrapper.mjs
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-http_dist-es_index_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-http_dist-es_index_js.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-ini_dist-es_index_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-ini_dist-es_index_js.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-login_dist-es_index_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-login_dist-es_index_js.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-process_dist-es_index_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-process_dist-es_index_js.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-sso_dist-es_index_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-sso_dist-es_index_js.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-web-identity_dist-es_index_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_aws-sdk_credential-provider-web-identity_dist-es_index_js.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_smithy_credential-provider-imds_dist-es_index_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/node_modules_smithy_credential-provider-imds_dist-es_index_js.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/pyodide-worker.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/pyodide-worker.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendor/cfn-guard/guard.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendor/cfn-guard/guard_bg.wasm
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendor/cfn-guard/index.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendor/cfn-guard/package.json
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_aws-sdk_client-cloudcontrol_dist-es_index_js-node_modules_aws-sdk_client-4d5eee.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_aws-sdk_client-cloudcontrol_dist-es_index_js-node_modules_aws-sdk_client-4d5eee.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_aws-sdk_credential-provider-sso_dist-es_loadSso_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_aws-sdk_credential-provider-sso_dist-es_loadSso_js.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_aws-sdk_nested-clients_dist-es_submodules_signin_index_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_aws-sdk_nested-clients_dist-es_submodules_signin_index_js.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_aws-sdk_nested-clients_dist-es_submodules_sso-oidc_index_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_aws-sdk_nested-clients_dist-es_submodules_sso-oidc_index_js.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_aws-sdk_nested-clients_dist-es_submodules_sts_index_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_aws-sdk_nested-clients_dist-es_submodules_sts_index_js.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_base2_pretty-print-object_dist_index_js-node_modules_vscode-jsonrpc_node-9a0a8d.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_base2_pretty-print-object_dist_index_js-node_modules_vscode-jsonrpc_node-9a0a8d.js.map
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_bowser_src_bowser_js.js
- create mode 100644 .cache/aws/toolkits/language-servers/cloudformation-languageserver/1.14.0/cloudformation-languageserver-1.14.0-linux-x64-node24/vendors-node_modules_bowser_src_bowser_js.js.map
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-0d3b941914eb925f64a185cd918176181ba3ee80a812bd2fab4fc4e1f0d60955.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-0d87d0212e34593b1aa60f0ea8505fbfacdacf4c5cf5ebeb6153980cf749225e.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-0e7282a00e2b24b8b21e88957901fdeaf36124bb8b5160e8055b3df70afc57f3.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-0ec61875ff41af79caf42d6d560a6f44d7b5d79cf7e3ec6a4b9c97539602439f.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-10e8537cd0634d22ca98f07f64b4e90dcc33325f7f2d2ad90833414af46aee23.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-1e04f19521cbde13b692d125586498f216e45615759f4deba0d56a098280c582.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-28c8eb45c305005aef94f76e7768dae67e93ef3ecce0a063cd693ad612e93ccc.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-2b969127439b2fb0156a33b29bbcb06e47cc38b1a96e70de2e8cd7591ff193f1.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-317ad17bb047c9ce26aaf2cd7aa2ad085e99849d4e14c45af1882e56d03941d4.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-3a50b058fddb0d22edefbad4199e3c81d414f7f779df43c75dea2400936f77e5.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-479b2a2225a0fe76e18b8fcb95858319a4636c90671288e531787be9396f917d.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-4f73eff87fd2ec1bce4c40dba71ac5aa9fa972e0e6381061930daf467d20b868.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-52e622163a2de62a23455fd58a0769eeadac24d3d494c56654bcfeaf23e2b70d.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-5310658f8ca5b735030d87d39ad52b16dc747579e9cf1af02eee8a73789e8615.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-5ba6708dd278fa78dc91dae3070d7747a53ca888b16f90cef398b17b3050e9f5.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-5da4a89a98925f3b543e67c9509a66d322a1b21e68e31d8dbe24a08b441e900c.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-6bec819bcec1f57d6bb9256e7a8e566b9f8378a70e1558e6119ebea495f3bdb9.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-6ec15061e2a9080a98d5e6e9e02787c17d8d539ab4e1f65a2a282e9afdbb2635.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-734e2d90d52c13f13b2b27059cc4e21b43ff874c5f13eb7ca6d7b19cc8b1914f.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-74b851a94bc967b621736733410a1ae267bf28ef6ea50fc13f7fd7a55c804b35.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-7c45634ab7d4cca16923fe05e69a4c3d0044d5871fe9c13f5d589c942246c4ae.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-7ed866fd2a28f50ece00d5815e442921bd9a4974ca2f01cc730d4cafbbfcefc6.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-8702b8c9e65d8632c19d04dde28a6d3e4e3c7b4a314f61719411208864701c61.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-91e5bc1f95941ccb484768efee02cc7e43023397c10b71b8565dc5d326299b2f.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-93062501c2048a649c2a5fb40f76fbf477882321158517aec1e09fe751c578c2.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-9770d7f8aa4d474a0d36a5f7c9b72075b9ef032b9acb86e81ecef5a480ac4438.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-9824a0b6f976089d66d74c4730bb4fecda239d8085da0e0ac7915eb24b9723ba.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-9acdb154af4187d3b7e6a14139c54532a122a4bd62e5041159efb6c63426c4e9.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-9db65bbc4cbbb3619c32e20ca69210e700247f649b58c07167295f354c0f02dd.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-a27f5b6b28a0d94dad655f70c381bceb6dbc34a0d6123f108023a5a07b23b519.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-a3fc37d95a4cf6a58856d812888cc274d9e8cfc4de93f0f5dfc89000c8711196.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-a9d60deec1132a55cf9def2aa4367b2e0e5db4ba99fd071fbec6cb00b9d31263.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-bf85f58c69c0073a98909f701c876fdb8a42dc27bc7c1d2685f8d06d3f0c2ef3.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-c20c3612f53e417079dc63f21f93590c7539335ab55cd600dd7aaca7b068f329.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-d2df500fe5c8bbcc39c6bfdcdf189c5193b3afe86c47215c8b17ad253742e3c2.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-d58c012a8fc5356409ca4a12c777835a20ea55a5785f73a58ce60c06dd9b8470.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-e49e463b400b00d345bc06597e331ff493a2f114ce91614efd54e8001f525662.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-e60c526e4584f75f11916f2204f56eaeae4f45d7c3aa2fcaa5476e11619bf532.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-e89c3d10643e5ab906f3b60eca5a9830a84720dd3ee8b6249e32ee897a70d854.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-e9766b6cc414fed70cf282d2774f05b3ef20f650533fb57b668c4456cd819371.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-eab9f040a46246a65dfb756e5d3d7a063acccc2a26312888b78456feb7451e92.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-ef5056a59e756a2890ede049e025d570ba52cae2aee6a160eabb3a4bc2164ea2.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-fdfb92488f6ec5eab4e9ce83a801519da596c02a2edf64b234b90a2540ad973d.pkl
- create mode 100644 .cache/jedi/CPython-313-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-ffb5a6a46e3123c69debd9465f3b320e20502fd0c820dd950542c22a324b95ac.pkl
- create mode 100644 .cache/jedi/PARSO-CACHE-LOCK
- create mode 100644 .cache/pip/http-v2/3/8/c/3/e/38c3ede156be761749aa3a92c88969d783770a2ad74a7f6c4ce6e177
- create mode 100644 .cache/pip/http-v2/3/8/c/3/e/38c3ede156be761749aa3a92c88969d783770a2ad74a7f6c4ce6e177.body
- create mode 100644 .cache/pip/http-v2/4/1/7/1/6/41716b2d8ff8c6d83c07dd9aa4bf6e7a5af85e6cccd5ea5900a51ac0
- create mode 100644 .cache/pip/http-v2/4/1/7/1/6/41716b2d8ff8c6d83c07dd9aa4bf6e7a5af85e6cccd5ea5900a51ac0.body
- create mode 100644 .cache/pip/http-v2/4/6/f/d/c/46fdc2f2aad758ca628097c56717d9d2d7c79cfd5dfd0995b76b6968
- create mode 100644 .cache/pip/http-v2/4/6/f/d/c/46fdc2f2aad758ca628097c56717d9d2d7c79cfd5dfd0995b76b6968.body
- create mode 100644 .cache/pip/http-v2/5/9/0/7/8/590788a426b0976f92c96f252e5bee66967e226bd3251eebadf6c615
- create mode 100644 .cache/pip/http-v2/5/9/0/7/8/590788a426b0976f92c96f252e5bee66967e226bd3251eebadf6c615.body
- create mode 100644 .cache/pip/http-v2/8/6/7/c/0/867c06d473957e93978546b2a21b16312f29efe554288d123d8e90e7
- create mode 100644 .cache/pip/http-v2/8/6/7/c/0/867c06d473957e93978546b2a21b16312f29efe554288d123d8e90e7.body
- create mode 100644 .cache/pip/http-v2/a/1/9/5/3/a19537d3cf37c122db841d6fe4cd322bc10d1a558bb00d146b85cb9a
- create mode 100644 .cache/pip/http-v2/a/1/9/5/3/a19537d3cf37c122db841d6fe4cd322bc10d1a558bb00d146b85cb9a.body
- create mode 100644 .cache/pip/http-v2/e/d/8/1/5/ed815867901506f08583e8ddff42e720c92e74d7831a1b519ac17484
- create mode 100644 .cache/pip/http-v2/e/d/8/1/5/ed815867901506f08583e8ddff42e720c92e74d7831a1b519ac17484.body
- create mode 100644 .cache/pip/selfcheck/ab2bb442149194bcbab5700d8f932112632ba9320db09910f4a4422b
- create mode 100644 .claude/agents/sagemaker-default-agent.md
- create mode 100644 .claude/settings.json
- create mode 120000 .claude/skills/aws-ai-ml
- create mode 100644 .code-editor-server/data/logs/20261204T005535/remoteCLI.log
- create mode 100644 .code-editor-server/data/logs/20261204T005635/remoteCLI.log
- create mode 100644 .gitconfig
- create mode 100644 .kiro/agents/sagemaker-default-agent.json
- create mode 100644 .kiro/settings/cli.json
- create mode 120000 .kiro/skills/aws-ai-ml
- create mode 100644 .local/state/aws-cloudformation-languageserver/lmdb/markers/owner.468.running
- create mode 100644 .local/state/aws-cloudformation-languageserver/lmdb/v7/.heartbeat
- create mode 100644 .local/state/aws-cloudformation-languageserver/lmdb/v7/data.mdb
- create mode 100644 .local/state/aws-cloudformation-languageserver/lmdb/v7/lock.mdb
- create mode 100644 .local/state/aws-cloudformation-languageserver/logs/aws-cloudformation-languageserver-2026-12-04.log
- create mode 100644 nova_results.csv
  create mode 100644 nova_results.json
  create mode 100644 sagemaker-code-editor-server-data/data/CachedProfilesData/__default__profile__/extensions.builtin.cache
  create mode 100644 sagemaker-code-editor-server-data/data/CachedProfilesData/__default__profile__/extensions.user.cache
@@ -498,3 +358,143 @@ clear
 find . -name "*.txt" -o -name "*.rtf" -o -name "*.py" -o -name "*.json" -o -name "*.csv" 2>/dev/null
 # Or more broadly:
 find ~ -maxdepth 4 -name "titan_experiments*" -o -name "Titan*" -o -name "nova_results*" 2>/dev/null
+find . -maxdepth 3 -name "titan*" -o -name "nova*" -o -name "HTTP*" -o -name "#*" 2>/dev/null
+rm "titan_experiments.py.txt"
+rm "# nova-project"
+rm "HTTP___List_Products.json"
+diff titan_experiment1.py titan_experiments.py
+# List recent backups/backups directory
+ls -la ~/sagemaker-backups/ 2>/dev/null
+ls -la ~/backups/ 2>/dev/null
+# Check .git if you had a repo
+git log --oneline -5 2>/dev/null
+git checkout HEAD -- titan_experiment1.py nova_results.json nova_results.csv 2>/dev/null
+aws s3 ls s3://amazon-sagemaker-275829499356-us-east-2-atno1i16d51c89 / 2>/dev/null
+aws s3 cp s3://amazon-sagemaker-275829499356-us-east-2-atno1i16d51c89 /path/to/nova_results.json . 2>/dev/null
+ls -la ~/.local/share/Trash/files/ 2>/dev/null
+clear
+git checkout HEAD -- titan_experiment1.py nova_results.json nova_results.csv
+git checkout HEAD -- titan_experiment1.py nova_results.json nova_results.csv
+ls -la titan_experiment1.py nova_results.json nova_results.csv
+diff titan_experiment1.py titan_experiments.py 2>/dev/null
+rm titan_experiment1.py
+git add titan_experiments.py
+git commit -m "Clean up: remove mojibake duplicate, keep clean version"
+git add .
+git status
+git add titan_experiments.py
+git commit -m "Clean up: remove mojibake duplicate, keep clean version"
+git push
+clear
+cd nova-project
+```bash
+cat > README.md << 'EOF'
+# Nova Experiment Harness
+
+Experiment harness for Amazon Nova Micro and Nova Lite models via the Bedrock Converse API. Tests prompt variations, temperature, max tokens, data type handling, and side-by-side model comparison.
+
+## Prerequisites
+
+- **Python 3.10+** (uses `list[...]` type hints)
+- **boto3 >= 1.34**
+- **AWS credentials** configured (via `~/.aws/credentials`, `AWS_PROFILE`, or environment variables)
+- **IAM permission**: `bedrock:InvokeModel` for Nova model ARNs
+- Bedrock model access enabled for `amazon.nova-micro-v1:0` and `amazon.nova-lite-v1:0`
+
+## Setup
+
+```bash
+git status
+cat > README.md << 'EOF'
+# Nova Experiment Harness
+
+Experiment harness for Amazon Nova Micro and Nova Lite models via the Bedrock Converse API. Tests prompt variations, temperature, max tokens, data type handling, and side-by-side model comparison.
+
+## Prerequisites
+
+- **Python 3.10+** (uses `list[...]` type hints)
+- **boto3 >= 1.34**
+- **AWS credentials** configured (via `~/.aws/credentials`, `AWS_PROFILE`, or environment variables)
+- **IAM permission**: `bedrock:InvokeModel` for Nova model ARNs
+- Bedrock model access enabled for `amazon.nova-micro-v1:0` and `amazon.nova-lite-v1:0`
+
+## Setup
+
+```bash
+pip install --upgrade boto3
+# Run all experiments
+python3 titan_experiments.py
+
+# Run a specific experiment
+python3 titan_experiments.py --exp temperature
+python3 titan_experiments.py --exp prompt_variations
+python3 titan_experiments.py --exp max_tokens
+python3 titan_experiments.py --exp data_types
+python3 titan_experiments.py --exp micro_vs_lite
+
+# Enable debug output (print request bodies)
+python3 titan_experiments.py --debug
+
+clear
+clear
+git status
+git add .
+git commit -m "add README and updated extensions"
+git push
+git status
+clear
+# Show your existing buckets
+aws s3 ls
+# Then pick one and push:
+aws s3 sync . s3://<your-bucket-name>/nova-project --exclude "*.git*"
+aws s3 sync . s3://amazon-sagemaker-275829499356-us-east-2-atno1i16d51c89/nova-project --exclude "*.git*"
+ls -la
+git add README.MD titan_experiments.py nova_results.csv nova_results.json
+git status
+git commit -m "Add README and final project files"
+git push origin main
+git commit -a
+git add 
+git push
+ aws s3 ls
+aws s3 sync . s3://amazon-sagemaker-275829499356-us-east-2-atno1i16d51c89/nova-project --exclude ".git/*"
+aws s3 ls s3://amazon-sagemaker-275829499356-us-east-2-atno1i16d51c89/nova-project/
+clear
+git add .
+git commit -m "Final project state with README and results"
+git push origin main
+cd /home/sagemaker-user
+unzip nova-harness.zip
+cd nova-harness
+pip install -r src/requirements.txt
+ls -l /home/sagemaker-user/*.zip
+ls -l /home/sagemaker-user/*.zip
+find / -name "nova-harness*" 2>/dev/null
+cd /home/sagemaker-user
+git pull origin main
+ls
+cd /home/sagemaker-user
+cp titan_experiments.py ~/titan_experiments.old.py   # backup outside git's reach
+git stash                                            # sets your local edits aside
+git pull origin main
+ls
+pip install -r src/requirements.txt
+python3 -m unittest discover -s tests -v
+cd /home/sagemaker-user
+mkdir -p src tests iam
+git mv titan_experiments.py src/
+git mv requirements.txt src/
+git mv test_titan_experiments.py tests/
+git mv harness-policy.json iam/
+git rm -f README.MD          # old uppercase README, replaced by README.md
+mv titan_experiments.old.py /tmp/   # backup copy, keeps it out of git
+ls
+pip install -r src/requirements.txt
+python3 -m unittest discover -s tests -v
+git add src tests iam template.yaml README.md
+git commit -m "Move harness files into src/tests/iam layout"
+git push origin main
+aws sts get-caller-identity
+python3 src/titan_experiments.py --region us-west-2 --exp model_comparison --no-encrypt
+aws bedrock list-foundation-models --region us-west-2 --by-provider amazon   --query "modelSummaries[?contains(modelId,'titan-text')].[modelId,modelLifecycle.status]" --output table
+aws bedrock list-foundation-models --region us-east-1 --by-provider amazon   --query "modelSummaries[].[modelId,modelLifecycle.status]" --output table

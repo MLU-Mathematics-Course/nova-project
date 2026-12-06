@@ -304,7 +304,11 @@ def configure_logging(debug: bool = False) -> None:
 # X-RAY TRACING (no-op when the SDK is missing or disabled)
 # ─────────────────────────────────────────────────────────────────────────────
 
-_XRAY_ENABLED = _HAS_XRAY and os.environ.get("AWS_XRAY_SDK_ENABLED", "true").lower() != "false"
+_XRAY_ENABLED = (
+    _HAS_XRAY
+    and os.environ.get("AWS_XRAY_SDK_ENABLED", "true").lower() != "false"
+    and bool(os.environ.get("AWS_LAMBDA_FUNCTION_NAME") or os.environ.get("AWS_XRAY_DAEMON_ADDRESS"))
+)
 if _XRAY_ENABLED:
     xray_recorder.configure(context_missing="LOG_ERROR")
     _xray_patch(("botocore",))  # every boto3 call becomes a subsegment
