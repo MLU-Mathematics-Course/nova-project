@@ -1,0 +1,191 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  Nova / Titan Bedrock experiment harness: Lambda + KMS-encrypted S3 results
+  bucket + Secrets Manager config + least-privilege role. Deploy to us-west-2.
+
+Parameters:
+  BedrockRegion:
+    Type: String
+    Default: us-west-2
+    Description: Region whose Bedrock endpoint the harness calls (requirement - us-west-2).
+  ResultsRetentionDays:
+    Type: Number
+    Default: 90
+    Description: Days before result objects expire.
+
+Resources:
+  # ── Encryption key (results bucket, secret) ────────────────────────────────
+  ResultsKey:
+    Type: AWS::KMS::Key
+    Properties:
+      Description: !Sub "${AWS::StackName} results and config encryption"
+      EnableKeyRotation: true
+      KeyPolicy:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: AccountAdminAndIamDelegation
+            Effect: Allow
+            Principal:
+              AWS: !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:root"
+            Action: "kms:*"
+            Resource: "*"
+
+  ResultsKeyAlias:
+    Type: AWS::KMS::Alias
+    Properties:
+      AliasName: !Sub "alias/${AWS::StackName}-results"
+      TargetKeyId: !Ref ResultsKey
+
+  # ── Results bucket: SSE-KMS default, TLS only, private ─────────────────────
+  ResultsBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - BucketKeyEnabled: true
+            ServerSideEncryptionByDefault:
+              SSEAlgorithm: aws:kms
+              KMSMasterKeyID: !GetAtt ResultsKey.Arn
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      VersioningConfiguration:
+        Status: Enabled
+      OwnershipControls:
+        Rules:
+          - ObjectOwnership: BucketOwnerEnforced
+      LifecycleConfiguration:
+        Rules:
+          - Id: ExpireResults
+            Status: Enabled
+            Prefix: results/
+            ExpirationInDays: !Ref ResultsRetentionDays
+            NoncurrentVersionExpiration:
+              NoncurrentDays: 30
+
+  ResultsBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref ResultsBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: DenyInsecureTransport
+            Effect: Deny
+            Principal: "*"
+            Action: "s3:*"
+            Resource:
+              - !GetAtt ResultsBucket.Arn
+              - !Sub "${ResultsBucket.Arn}/*"
+            Condition:
+              Bool:
+                aws:SecureTransport: "false"
+          - Sid: DenyUnencryptedPuts
+            Effect: Deny
+            Principal: "*"
+            Action: "s3:PutObject"
+            Resource: !Sub "${ResultsBucket.Arn}/*"
+            Condition:
+              StringNotEquals:
+                s3:x-amz-server-side-encryption: aws:kms
+
+  # ── Runtime configuration, read from Secrets Manager at run time ───────────
+  ConfigSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: nova-harness/config
+      Description: Harness runtime config (results bucket and KMS key).
+      KmsKeyId: !Ref ResultsKey
+      SecretString: !Sub '{"results_bucket":"${ResultsBucket}","kms_key_arn":"${ResultsKey.Arn}"}'
+
+  # ── Logs ───────────────────────────────────────────────────────────────────
+  HarnessLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub "/aws/lambda/${AWS::StackName}-harness"
+      RetentionInDays: 30
+
+  # ── Least-privilege execution role (mirrors iam/harness-policy.json) ───────
+  HarnessRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: harness-least-privilege
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: BedrockInvokeSpecificModels
+                Effect: Allow
+                Action: bedrock:InvokeModel
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:bedrock:${BedrockRegion}::foundation-model/amazon.nova-micro-v1:0"
+                  - !Sub "arn:${AWS::Partition}:bedrock:${BedrockRegion}::foundation-model/amazon.nova-lite-v1:0"
+                  - !Sub "arn:${AWS::Partition}:bedrock:${BedrockRegion}::foundation-model/amazon.titan-text-lite-v1"
+                  - !Sub "arn:${AWS::Partition}:bedrock:${BedrockRegion}::foundation-model/amazon.titan-text-express-v1"
+              - Sid: ReadHarnessConfigSecret
+                Effect: Allow
+                Action: secretsmanager:GetSecretValue
+                Resource: !Ref ConfigSecret
+              - Sid: KmsEncryptDecryptResults
+                Effect: Allow
+                Action:
+                  - kms:GenerateDataKey
+                  - kms:Decrypt
+                Resource: !GetAtt ResultsKey.Arn
+              - Sid: WriteEncryptedResultsToS3
+                Effect: Allow
+                Action: s3:PutObject
+                Resource: !Sub "${ResultsBucket.Arn}/results/*"
+              - Sid: WriteCloudWatchLogs
+                Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !Sub "${HarnessLogGroup.Arn}:*"
+              - Sid: XRayWrite  # these actions do not support resource-level scoping
+                Effect: Allow
+                Action:
+                  - xray:PutTraceSegments
+                  - xray:PutTelemetryRecords
+                Resource: "*"
+
+  # ── Function ───────────────────────────────────────────────────────────────
+  HarnessFunction:
+    Type: AWS::Serverless::Function
+    DependsOn: HarnessLogGroup
+    Properties:
+      FunctionName: !Sub "${AWS::StackName}-harness"
+      CodeUri: src/
+      Handler: titan_experiments.lambda_handler
+      Runtime: python3.12
+      Architectures: [x86_64]
+      MemorySize: 512
+      Timeout: 900
+      Role: !GetAtt HarnessRole.Arn
+      Tracing: Active
+      Environment:
+        Variables:
+          HARNESS_REGION: !Ref BedrockRegion
+          HARNESS_SECRET_ID: !Ref ConfigSecret
+
+Outputs:
+  FunctionName:
+    Value: !Ref HarnessFunction
+  ResultsBucketName:
+    Value: !Ref ResultsBucket
+  ResultsKeyArn:
+    Value: !GetAtt ResultsKey.Arn
+  ConfigSecretArn:
+    Value: !Ref ConfigSecret
