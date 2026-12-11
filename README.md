@@ -1,5 +1,5 @@
 
-# Nova / Titan Experiment Harness
+# Nova / Titan Experiment Harness - Project one
 
 Production-ready standalone CLI and Lambda experiment harness for Amazon Bedrock.  
 Compares **Amazon Nova Micro**, **Nova Lite**, and (legacy) Titan Text models using the Converse API, with structured logging, KMS encryption, Secrets Manager, X-Ray, and least-privilege IAM.
