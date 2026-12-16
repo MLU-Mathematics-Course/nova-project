@@ -1,4 +1,4 @@
-#*Lesson One*
+#**Lesson One**
 # Nova / Titan Experiment Harness - Project one
 
 Production-ready standalone CLI and Lambda experiment harness for Amazon Bedrock.  
